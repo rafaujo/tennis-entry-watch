@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "retrieved_at": "2026-11-28T18:14:57.798114Z",
+  "retrieved_at": "2026-11-29T03:02:59.540493Z",
   "tracking_started_at": "2026-08-12",
   "sources": [
     {
@@ -9126,8 +9126,8 @@
     },
     {
       "tournament": {
-        "tournament_id": "brest-challenger-2026",
-        "name": "Brest Challenger",
+        "tournament_id": "brest-open-2026",
+        "name": "Brest Open",
         "year": 2026,
         "start_date": "2026-10-26",
         "end_date": "2026-11-01",
@@ -9151,7 +9151,7 @@
       },
       "schedule_aliases": [
         "Brest",
-        "Brest Challenger"
+        "Brest Open"
       ],
       "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
       "source_type": "trusted_secondary",
@@ -9191,6 +9191,40 @@
       "source_type": "trusted_secondary",
       "draw_page_url": "https://en.wikipedia.org/wiki/2026_Challenger_Ciudad_de_Guayaquil_–_Singles",
       "event_page_url": "https://en.wikipedia.org/wiki/2026_Challenger_Ciudad_de_Guayaquil"
+    },
+    {
+      "tournament": {
+        "tournament_id": "marketbeat-open-2026",
+        "name": "MarketBeat Open",
+        "year": 2026,
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-01",
+        "category": "Challenger 100",
+        "surface": "Hard",
+        "location": {
+          "city": "Sioux Falls",
+          "country": "United States"
+        },
+        "main_draw_size": 32,
+        "qualifying_draw_size": 24,
+        "main_draw_qualifier_slots": 6,
+        "main_draw_wildcard_slots": 3,
+        "qualifying_wildcard_slots": 4,
+        "draw_published": false,
+        "draw_url": null,
+        "qualifying_list_published": false,
+        "entry_list_date": null,
+        "entry_ranking_date": null,
+        "status": "upcoming"
+      },
+      "schedule_aliases": [
+        "Sioux Falls",
+        "MarketBeat Open"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
+      "source_type": "trusted_secondary",
+      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Sioux_Falls_Challenger_–_Singles",
+      "event_page_url": "https://en.wikipedia.org/wiki/2026_Sioux_Falls_Challenger"
     },
     {
       "tournament": {
@@ -9259,40 +9293,6 @@
       "source_type": "trusted_secondary",
       "draw_page_url": "https://en.wikipedia.org/wiki/2026_Seoul_Open_Challenger_–_Singles",
       "event_page_url": "https://en.wikipedia.org/wiki/2026_Seoul_Open_Challenger"
-    },
-    {
-      "tournament": {
-        "tournament_id": "sioux-falls-challenger-2026",
-        "name": "Sioux Falls Challenger",
-        "year": 2026,
-        "start_date": "2026-10-26",
-        "end_date": "2026-11-01",
-        "category": "Challenger 100",
-        "surface": "Hard",
-        "location": {
-          "city": "Sioux Falls",
-          "country": "United States"
-        },
-        "main_draw_size": 32,
-        "qualifying_draw_size": 24,
-        "main_draw_qualifier_slots": 6,
-        "main_draw_wildcard_slots": 3,
-        "qualifying_wildcard_slots": 4,
-        "draw_published": false,
-        "draw_url": null,
-        "qualifying_list_published": false,
-        "entry_list_date": null,
-        "entry_ranking_date": null,
-        "status": "upcoming"
-      },
-      "schedule_aliases": [
-        "Sioux Falls",
-        "Sioux Falls Challenger"
-      ],
-      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
-      "source_type": "trusted_secondary",
-      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Sioux_Falls_Challenger_–_Singles",
-      "event_page_url": "https://en.wikipedia.org/wiki/2026_Sioux_Falls_Challenger"
     },
     {
       "tournament": {
@@ -10311,7 +10311,7 @@
       ],
       "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
       "source_type": "trusted_secondary",
-      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Engie_Open_Florianópolis_–_Singles",
+      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Engie_Open_Florianópolis_–_Men's_singles",
       "event_page_url": "https://en.wikipedia.org/wiki/2026_Engie_Open_Florianópolis"
     },
     {

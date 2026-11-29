@@ -1,4 +1,4 @@
-const CACHE_NAME = "tennis-entry-watch-8bbd1368304f";
+const CACHE_NAME = "tennis-entry-watch-30fc5a3d1952";
 const PRECACHE_URLS = [
   "./archive/index.html",
   "./assets/icons/apple-touch-icon.png",
@@ -19,7 +19,7 @@ const PRECACHE_URLS = [
   "./tournaments/augsburg-challenger-2026.html",
   "./tournaments/blumenau-challenger-2026.html",
   "./tournaments/braga-open-2026.html",
-  "./tournaments/brest-challenger-2026.html",
+  "./tournaments/brest-open-2026.html",
   "./tournaments/cali-open-2026.html",
   "./tournaments/cancun-challenger-2026.html",
   "./tournaments/cassis-open-provence-2026.html",
@@ -80,6 +80,7 @@ const PRECACHE_URLS = [
   "./tournaments/lisboa-belem-open-2026.html",
   "./tournaments/maia-open-2026.html",
   "./tournaments/manacor-challenger-2026.html",
+  "./tournaments/marketbeat-open-2026.html",
   "./tournaments/matsuyama-challenger-2026.html",
   "./tournaments/monastir-open-2026.html",
   "./tournaments/monastir-open-ii-2026.html",
@@ -117,7 +118,6 @@ const PRECACHE_URLS = [
   "./tournaments/shanghai-challenger-2026.html",
   "./tournaments/shanghai-masters-2026.html",
   "./tournaments/sion-challenger-2026.html",
-  "./tournaments/sioux-falls-challenger-2026.html",
   "./tournaments/slovak-open-2026.html",
   "./tournaments/soma-bay-open-ii-2026.html",
   "./tournaments/stockholm-open-2026.html",
