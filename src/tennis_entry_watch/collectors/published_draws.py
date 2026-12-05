@@ -570,10 +570,20 @@ def _overlay_wildcards(pool: list[Entry], wildcards: list[Entry]) -> list[Entry]
     return entries
 
 
+def _is_unfilled_draw_place(value: str) -> bool:
+    value = re.sub(r"^(?:Q|WC|LL)\s+", "", value.strip(), flags=re.I)
+    return bool(re.fullmatch(
+        r"(?:BYE|QUALIFIER(?:\s*[/\-]\s*(?:LUCKY LOSER|LL))?(?:\s+\d+)?|"
+        r"LUCKY LOSER(?:\s+\d+)?|TBA|TBD|TO BE (?:ANNOUNCED|DETERMINED)|Q\d*)",
+        value, re.I,
+    ))
+
+
 def _atp_text_names(
     text: str, section_label: str,
 ) -> list[tuple[str, EntryStatus, str | None, int | None, EntryStatus | None]]:
     results: list[tuple[str, EntryStatus, str | None, int | None, EntryStatus | None]] = []
+    seen_positions = {}
     in_draw = False
     for line in text.splitlines():
         if section_label in line:
@@ -584,6 +594,11 @@ def _atp_text_names(
                 in_draw = False
                 continue
         if not in_draw:
+            continue
+        raw_row = re.match(r"^\s*\d{1,3}\s+(.+?)\s*$", line)
+        if raw_row and _is_unfilled_draw_place(raw_row.group(1)):
+            # Check before extracting the country: uppercase QUALIFIER/TBA must
+            # not be split into a bogus player name plus a three-letter nation.
             continue
         match = re.match(r"^\s*(\d{1,3})\s*(.*?)([A-Z]{3})\s*$", line)
         nation = None
@@ -609,6 +624,9 @@ def _atp_text_names(
             if prefixed.group(2):
                 seed = int(prefixed.group(2))
             rest = prefixed.group(3)
+        if _is_unfilled_draw_place(rest):
+            # These are unfilled draw places, not players named 'Qualifier'.
+            continue
         if "," in rest:
             surname, given = (part.strip(" …") for part in rest.split(",", 1))
             name = f"{given} {surname}".strip()
@@ -616,7 +634,14 @@ def _atp_text_names(
             name = rest.strip(" …")
         status = DRAW_STATUS.get((status_token or "").upper(), EntryStatus.DA)
         previous_status = EntryStatus.ALT if (status_token or "").upper() == "ALT" else None
-        results.append((name, status, nation, seed, previous_status))
+        row = (name, status, nation, seed, previous_status)
+        position = int(match.group(1))
+        if position in seen_positions:
+            if seen_positions[position] != row:
+                raise ValueError(f"conflicting players at draw position {position}")
+            continue
+        seen_positions[position] = row
+        results.append(row)
     return results
 
 

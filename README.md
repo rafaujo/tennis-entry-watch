@@ -94,13 +94,13 @@ It rejects snapshots for different tournaments and snapshots supplied out of chr
 
 ## Automation
 
-`test.yml` runs tests and verifies the static build on pushes and pull requests. `deploy-pages.yml` tests, builds, uploads the `site/` artifact, and deploys it through GitHub Pages on pushes to `main` or manual dispatch.
+`test.yml` runs tests and verifies the static build on pushes and pull requests. `deploy-pages.yml` tests, builds, uploads the `site/` artifact, and deploys it through GitHub Pages on pushes to `main`, manual dispatch, or successful completion of the data-refresh workflow.
 
-`refresh-data.yml` runs three times per day and on manual dispatch. It retrieves the Live Tennis ranking and schedule pages and refreshes the annual Grand Slam/ATP/Challenger catalog. It validates table sizes, calendar counts, ranking order, normalized-name uniqueness, source overlap, and Pydantic models before running the offline suite and rebuilding the site. If semantic data changed, it force-updates the bot-owned `automation/refresh-tennis-data` branch and opens or updates one supervised pull request. A new retrieval timestamp alone does not create a change.
+`refresh-data.yml` runs three times per day and on manual dispatch. It runs the offline suite, retrieves the Live Tennis ranking and schedule pages, refreshes the annual Grand Slam/ATP/Challenger catalog, retains entry history, and collects published draws. After data-quality validation and rebuilding the site, changed data are committed directly to `main` and the successful run triggers deployment. No manual merge is required. Ranking/schedule retrieval timestamps alone do not create a data change; the workflow run records the time of the successful check.
 
 The calendar source is checked into `data/tournaments/catalog.json`, while reviewed name/date corrections live in `data/tournaments/overrides.json`. At a year boundary, the new year's events are merged with prior catalog history so archived pages are retained.
 
-The refresh workflow needs repository workflow permissions that allow GitHub Actions to create pull requests. It uses the temporary repository-scoped `GITHUB_TOKEN`; no personal token or source credential is stored.
+The refresh workflow requires `contents: write` to publish validated data. It uses the temporary repository-scoped `GITHUB_TOKEN`; no personal token or source credential is stored. Draw-source warnings appear in the Actions run summary as well as the logs, so a successful run is not mistaken for a guarantee that every external source was available.
 
 The repository owner must select **GitHub Actions** as the Pages source in repository settings. Deployment uses GitHub's standard Pages permissions and requires no secrets. The workflow is prepared but cannot deploy until the repository exists on GitHub and Pages is enabled.
 
@@ -115,6 +115,8 @@ Official ATP/Challenger PDFs provide entry methods, including seeded `WC1`/`WC 1
 Before publication, explicit singles wild-card lists on the exact event's Wikipedia page are collected as secondary evidence when available. Reviewed official news announcements can be configured under `wildcard_announcements` in `data/tournaments/draw_sources.json`, with separate `main_wildcards` and `qualifying_wildcards`. Generic participation news is not enough to classify a player as WC. Confirmed entry methods survive less-detailed schedule refreshes; the published draw takes priority.
 
 Qualifying projections reserve WC places according to ATP draw composition (for example, 20 direct places plus 4 WCs in a 24-player Challenger qualifying draw). Excess tracked candidates form a ranked `PROJ Q ALT` queue. The final known queue is retained after draw publication. A draw alone cannot reconstruct players who signed in but never entered, so missing qualifying-alternate data remains explicitly unavailable rather than being generated from ranking alone.
+
+Main-draw and qualifying queues retain positions from a single snapshot rather than combining queues from different dates. Verified main-draw queues take priority over projections. Unnamed `Qualifier` places in provisional PDFs are not player entries. Every snapshot is revalidated before writing, so an invalid collection cannot overwrite the last valid snapshot or its pre-draw history.
 
 ## First real source
 

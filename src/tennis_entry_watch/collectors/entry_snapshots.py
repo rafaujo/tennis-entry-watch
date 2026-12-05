@@ -34,10 +34,13 @@ def predraw_snapshot_path(root: Path, tournament_id: str) -> Path:
 
 
 def load_entry_snapshots(root: Path) -> list[EntryList]:
-    return [
-        EntryList.model_validate_json(path.read_text(encoding="utf-8-sig"))
-        for path in sorted(root.glob("*/current.json"))
-    ]
+    snapshots = []
+    for path in sorted(root.glob("*/current.json")):
+        try:
+            snapshots.append(EntryList.model_validate_json(path.read_text(encoding="utf-8-sig")))
+        except ValueError as exc:
+            raise ValueError(f"Invalid entry snapshot {path}: {exc}") from exc
+    return snapshots
 
 
 def _semantic_payload(entry_list: EntryList) -> dict:
@@ -84,6 +87,9 @@ def _retain_predraw_snapshot(entry_list: EntryList, root: Path) -> None:
 
 
 def write_entry_snapshot(entry_list: EntryList, root: Path) -> bool:
+    # model_copy(update=...) does not validate nested entries. Reject invalid
+    # merges before touching either the last valid file or its pre-draw history.
+    entry_list = EntryList.model_validate(entry_list.model_dump())
     destination = snapshot_path(root, entry_list.tournament.tournament_id)
     previous = None
     if destination.exists():
@@ -147,19 +153,22 @@ def merge_published_draw_history(
     history: EntryList,
 ) -> EntryList:
     """Keep known entry metadata and pre-draw history beside an official draw."""
-    has_verified_alternates = any(
-        entry.status == EntryStatus.ALT
-        and not is_projected_main_alternate(entry)
-        for entry in published.entries
+    current_queue = [entry for entry in published.entries if entry.status == EntryStatus.ALT]
+    historical_queue = [entry for entry in history.entries if entry.status == EntryStatus.ALT]
+    current_verified = any(not is_projected_main_alternate(entry) for entry in current_queue)
+    history_verified = any(not is_projected_main_alternate(entry) for entry in historical_queue)
+    # A queue's positions belong to one snapshot. Never union different dates:
+    # yesterday's #2 may be today's #1. Prefer a verified queue to a projection,
+    # otherwise keep the queue already retained with the published draw.
+    queue = (
+        historical_queue if not current_queue or (history_verified and not current_verified)
+        else current_queue
     )
-    entries = [
-        entry
-        for entry in published.entries
-        if not (
-            has_verified_alternates
-            and is_projected_main_alternate(entry)
-        )
-    ]
+    if any(not is_projected_main_alternate(entry) for entry in queue):
+        queue = [entry for entry in queue if not is_projected_main_alternate(entry)]
+    entries = [entry for entry in published.entries if entry.status != EntryStatus.ALT]
+    known_ids = {entry.player.player_id for entry in entries}
+    entries.extend(entry for entry in queue if entry.player.player_id not in known_ids)
     published_positions = {
         entry.player.player_id: index
         for index, entry in enumerate(entries)
@@ -197,23 +206,12 @@ def merge_published_draw_history(
     )
     draw_looks_complete = len(published_positions) >= historical_acceptances
     entry_ids = {entry.player.player_id for entry in entries}
-    entry_positions = {
-        entry.player.player_id: index for index, entry in enumerate(entries)
-    }
     for previous in history.entries:
         if previous.player.player_id in entry_ids:
-            index = entry_positions[previous.player.player_id]
-            if (
-                previous.status == EntryStatus.ALT
-                and not is_projected_main_alternate(previous)
-                and is_projected_main_alternate(entries[index])
-            ):
-                entries[index] = previous
             continue
-        if previous.status in {EntryStatus.ALT, EntryStatus.OUT}:
+        if previous.status == EntryStatus.OUT:
             entries.append(previous)
             entry_ids.add(previous.player.player_id)
-            entry_positions[previous.player.player_id] = len(entries) - 1
             continue
         if previous.status in accepted_statuses and draw_looks_complete:
             entries.append(
@@ -228,17 +226,6 @@ def merge_published_draw_history(
                 )
             )
             entry_ids.add(previous.player.player_id)
-            entry_positions[previous.player.player_id] = len(entries) - 1
-
-    if any(
-        entry.status == EntryStatus.ALT
-        and not is_projected_main_alternate(entry)
-        for entry in entries
-    ):
-        entries = [
-            entry for entry in entries
-            if not is_projected_main_alternate(entry)
-        ]
 
     qualifying_entries = list(published.qualifying_entries)
     qualifying_history = {entry.player.player_id: entry for entry in history.qualifying_entries}
