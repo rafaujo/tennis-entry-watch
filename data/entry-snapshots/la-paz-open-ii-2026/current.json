@@ -23,7 +23,7 @@
     "entry_ranking_date": null,
     "status": "upcoming"
   },
-  "snapshot_at": "2026-12-14T01:55:37.263414Z",
+  "snapshot_at": "2026-12-15T07:40:42.488639Z",
   "entries": [
     {
       "player": {
@@ -35,7 +35,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 199,
+      "current_rank": 200,
       "alternate_position": null,
       "seed": 1,
       "projected_seed": null,
@@ -43,7 +43,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -58,7 +58,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 803,
+      "current_rank": 827,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -66,7 +66,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -81,7 +81,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 847,
+      "current_rank": 854,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -89,7 +89,76 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
+        "source_type": "atp_official",
+        "collector": "protennislive_pdf_draw"
+      }
+    },
+    {
+      "player": {
+        "player_id": "ser-hernandez-ramirez",
+        "name": "Ser HERNANDEZ RAMIREZ",
+        "nationality": "COL",
+        "atp_id": null,
+        "birth_date": null
+      },
+      "status": "Q",
+      "entry_rank": null,
+      "current_rank": null,
+      "alternate_position": null,
+      "seed": null,
+      "projected_seed": null,
+      "previous_status": null,
+      "withdrawn_at": null,
+      "source": {
+        "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
+        "source_type": "atp_official",
+        "collector": "protennislive_pdf_draw"
+      }
+    },
+    {
+      "player": {
+        "player_id": "brandon-perez",
+        "name": "Brandon PEREZ",
+        "nationality": "VEN",
+        "atp_id": null,
+        "birth_date": null
+      },
+      "status": "Q",
+      "entry_rank": null,
+      "current_rank": null,
+      "alternate_position": null,
+      "seed": null,
+      "projected_seed": null,
+      "previous_status": "ALT",
+      "withdrawn_at": null,
+      "source": {
+        "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
+        "source_type": "atp_official",
+        "collector": "protennislive_pdf_draw"
+      }
+    },
+    {
+      "player": {
+        "player_id": "manuel-mouilleron-salvo",
+        "name": "Manuel MOUILLERON SALVO",
+        "nationality": "ARG",
+        "atp_id": null,
+        "birth_date": null
+      },
+      "status": "Q",
+      "entry_rank": null,
+      "current_rank": null,
+      "alternate_position": null,
+      "seed": null,
+      "projected_seed": null,
+      "previous_status": null,
+      "withdrawn_at": null,
+      "source": {
+        "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -112,7 +181,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -135,7 +204,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -150,7 +219,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 343,
+      "current_rank": 344,
       "alternate_position": null,
       "seed": 3,
       "projected_seed": null,
@@ -158,7 +227,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -181,7 +250,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -196,7 +265,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 636,
+      "current_rank": 641,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -204,7 +273,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -227,7 +296,30 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
+        "source_type": "atp_official",
+        "collector": "protennislive_pdf_draw"
+      }
+    },
+    {
+      "player": {
+        "player_id": "santiago-lora",
+        "name": "Santiago LORA",
+        "nationality": "BOL",
+        "atp_id": null,
+        "birth_date": null
+      },
+      "status": "Q",
+      "entry_rank": null,
+      "current_rank": null,
+      "alternate_position": null,
+      "seed": null,
+      "projected_seed": null,
+      "previous_status": "ALT",
+      "withdrawn_at": null,
+      "source": {
+        "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -242,7 +334,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 809,
+      "current_rank": 814,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -250,7 +342,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -265,7 +357,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 592,
+      "current_rank": 593,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -273,7 +365,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -288,7 +380,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 426,
+      "current_rank": 428,
       "alternate_position": null,
       "seed": 8,
       "projected_seed": null,
@@ -296,7 +388,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -311,7 +403,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 374,
+      "current_rank": 370,
       "alternate_position": null,
       "seed": 6,
       "projected_seed": null,
@@ -319,7 +411,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -334,7 +426,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 929,
+      "current_rank": 937,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -342,7 +434,30 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
+        "source_type": "atp_official",
+        "collector": "protennislive_pdf_draw"
+      }
+    },
+    {
+      "player": {
+        "player_id": "nicolas-hollender",
+        "name": "Nicolas HOLLENDER",
+        "nationality": "ARG",
+        "atp_id": null,
+        "birth_date": null
+      },
+      "status": "Q",
+      "entry_rank": null,
+      "current_rank": null,
+      "alternate_position": null,
+      "seed": null,
+      "projected_seed": null,
+      "previous_status": "ALT",
+      "withdrawn_at": null,
+      "source": {
+        "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -357,7 +472,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 631,
+      "current_rank": 634,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -365,7 +480,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -380,7 +495,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 656,
+      "current_rank": 660,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -388,7 +503,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -403,7 +518,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 982,
+      "current_rank": 923,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -411,7 +526,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -426,7 +541,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 649,
+      "current_rank": 654,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -434,7 +549,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -457,7 +572,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -480,7 +595,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -495,7 +610,7 @@
       },
       "status": "WC",
       "entry_rank": null,
-      "current_rank": 897,
+      "current_rank": 901,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -503,7 +618,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -518,7 +633,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 657,
+      "current_rank": 639,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -526,7 +641,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -549,7 +664,30 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
+        "source_type": "atp_official",
+        "collector": "protennislive_pdf_draw"
+      }
+    },
+    {
+      "player": {
+        "player_id": "federico-zeballos",
+        "name": "Federico ZEBALLOS",
+        "nationality": "BOL",
+        "atp_id": null,
+        "birth_date": null
+      },
+      "status": "Q",
+      "entry_rank": null,
+      "current_rank": null,
+      "alternate_position": null,
+      "seed": null,
+      "projected_seed": null,
+      "previous_status": "ALT",
+      "withdrawn_at": null,
+      "source": {
+        "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -564,7 +702,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 455,
+      "current_rank": 456,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -572,7 +710,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -587,7 +725,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 476,
+      "current_rank": 475,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -595,7 +733,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -618,7 +756,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/mds.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -658,52 +796,6 @@
       "entry_rank": null,
       "current_rank": null,
       "alternate_position": 2,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
-        "source_type": "trusted_secondary",
-        "collector": "qualifying_draw_main_alternate_projection"
-      }
-    },
-    {
-      "player": {
-        "player_id": "brandon-perez",
-        "name": "Brandon PEREZ",
-        "nationality": "VEN",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "ALT",
-      "entry_rank": null,
-      "current_rank": null,
-      "alternate_position": 3,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
-        "source_type": "trusted_secondary",
-        "collector": "qualifying_draw_main_alternate_projection"
-      }
-    },
-    {
-      "player": {
-        "player_id": "federico-zeballos",
-        "name": "Federico ZEBALLOS",
-        "nationality": "BOL",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "ALT",
-      "entry_rank": null,
-      "current_rank": null,
-      "alternate_position": 4,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
@@ -878,29 +970,6 @@
     },
     {
       "player": {
-        "player_id": "nicolas-hollender",
-        "name": "Nicolas HOLLENDER",
-        "nationality": "ARG",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "ALT",
-      "entry_rank": null,
-      "current_rank": null,
-      "alternate_position": 12,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
-        "source_type": "trusted_secondary",
-        "collector": "qualifying_draw_main_alternate_projection"
-      }
-    },
-    {
-      "player": {
         "player_id": "oliver-andre-solis-encinas",
         "name": "Oliver Andre SOLIS ENCINAS",
         "nationality": "BOL",
@@ -980,29 +1049,6 @@
       "entry_rank": null,
       "current_rank": null,
       "alternate_position": 16,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
-        "source_type": "trusted_secondary",
-        "collector": "qualifying_draw_main_alternate_projection"
-      }
-    },
-    {
-      "player": {
-        "player_id": "santiago-lora",
-        "name": "Santiago LORA",
-        "nationality": "BOL",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "ALT",
-      "entry_rank": null,
-      "current_rank": null,
-      "alternate_position": 17,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
@@ -1118,7 +1164,7 @@
       },
       "status": "QDA",
       "entry_rank": null,
-      "current_rank": 784,
+      "current_rank": 789,
       "alternate_position": null,
       "seed": 1,
       "projected_seed": null,
@@ -1126,7 +1172,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1149,7 +1195,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1172,7 +1218,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1195,7 +1241,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1218,7 +1264,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1241,7 +1287,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1264,7 +1310,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1287,7 +1333,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1310,7 +1356,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1333,7 +1379,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1356,7 +1402,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1379,7 +1425,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1402,7 +1448,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1425,7 +1471,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1448,7 +1494,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1471,7 +1517,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1494,7 +1540,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1517,7 +1563,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1540,7 +1586,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1563,7 +1609,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }
@@ -1586,7 +1632,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://www.protennislive.com/posting/2026/3196/qs.pdf",
-        "retrieved_at": "2026-12-14T01:55:37.263414Z",
+        "retrieved_at": "2026-12-15T07:40:42.488639Z",
         "source_type": "atp_official",
         "collector": "protennislive_pdf_draw"
       }

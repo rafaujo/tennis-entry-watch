@@ -23,7 +23,7 @@
     "entry_ranking_date": null,
     "status": "complete"
   },
-  "snapshot_at": "2026-12-14T01:55:33.727535Z",
+  "snapshot_at": "2026-12-15T07:40:36.497590Z",
   "entries": [
     {
       "player": {
@@ -35,7 +35,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 526,
+      "current_rank": 529,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -43,7 +43,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -58,7 +58,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 555,
+      "current_rank": 557,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -66,7 +66,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -81,7 +81,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 589,
+      "current_rank": 590,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -89,7 +89,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -104,7 +104,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 624,
+      "current_rank": 614,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -112,7 +112,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -127,7 +127,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 648,
+      "current_rank": 652,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -135,7 +135,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -150,7 +150,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 667,
+      "current_rank": 668,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -158,7 +158,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -173,7 +173,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 678,
+      "current_rank": 682,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -181,7 +181,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -196,7 +196,7 @@
       },
       "status": "DA",
       "entry_rank": null,
-      "current_rank": 718,
+      "current_rank": 715,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -204,7 +204,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -217,40 +217,17 @@
         "atp_id": null,
         "birth_date": null
       },
-      "status": "ALT",
+      "status": "DA",
       "entry_rank": null,
-      "current_rank": 730,
-      "alternate_position": 1,
+      "current_rank": 736,
+      "alternate_position": null,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
-        "source_type": "trusted_secondary",
-        "collector": "live_tennis_schedule_snapshot"
-      }
-    },
-    {
-      "player": {
-        "player_id": "artur-kukasian",
-        "name": "Artur Kukasian",
-        "nationality": "RUS",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "ALT",
-      "entry_rank": null,
-      "current_rank": 745,
-      "alternate_position": 2,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -265,15 +242,15 @@
       },
       "status": "ALT",
       "entry_rank": null,
-      "current_rank": 751,
-      "alternate_position": 3,
+      "current_rank": 772,
+      "alternate_position": 1,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -288,15 +265,15 @@
       },
       "status": "ALT",
       "entry_rank": null,
-      "current_rank": 803,
-      "alternate_position": 4,
+      "current_rank": 827,
+      "alternate_position": 2,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -311,15 +288,15 @@
       },
       "status": "ALT",
       "entry_rank": null,
-      "current_rank": 823,
-      "alternate_position": 5,
+      "current_rank": 828,
+      "alternate_position": 3,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -334,15 +311,38 @@
       },
       "status": "ALT",
       "entry_rank": null,
-      "current_rank": 845,
-      "alternate_position": 6,
+      "current_rank": 833,
+      "alternate_position": 4,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
+        "source_type": "trusted_secondary",
+        "collector": "live_tennis_schedule_snapshot"
+      }
+    },
+    {
+      "player": {
+        "player_id": "matteo-covato",
+        "name": "Matteo Covato",
+        "nationality": "ITA",
+        "atp_id": null,
+        "birth_date": null
+      },
+      "status": "ALT",
+      "entry_rank": null,
+      "current_rank": 854,
+      "alternate_position": 5,
+      "seed": null,
+      "projected_seed": null,
+      "previous_status": null,
+      "withdrawn_at": null,
+      "source": {
+        "url": "https://live-tennis.eu/en/atp-schedule",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -357,61 +357,15 @@
       },
       "status": "ALT",
       "entry_rank": null,
-      "current_rank": 857,
-      "alternate_position": 7,
+      "current_rank": 863,
+      "alternate_position": 6,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
-        "source_type": "trusted_secondary",
-        "collector": "live_tennis_schedule_snapshot"
-      }
-    },
-    {
-      "player": {
-        "player_id": "marcus-walters",
-        "name": "Marcus Walters",
-        "nationality": "GBR",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "ALT",
-      "entry_rank": null,
-      "current_rank": 895,
-      "alternate_position": 8,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
-        "source_type": "trusted_secondary",
-        "collector": "live_tennis_schedule_snapshot"
-      }
-    },
-    {
-      "player": {
-        "player_id": "william-jansen",
-        "name": "William Jansen",
-        "nationality": "GBR",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "ALT",
-      "entry_rank": null,
-      "current_rank": 899,
-      "alternate_position": 9,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -426,15 +380,15 @@
       },
       "status": "ALT",
       "entry_rank": null,
-      "current_rank": 903,
-      "alternate_position": 10,
+      "current_rank": 934,
+      "alternate_position": 7,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -449,15 +403,15 @@
       },
       "status": "ALT",
       "entry_rank": null,
-      "current_rank": 964,
-      "alternate_position": 11,
+      "current_rank": 947,
+      "alternate_position": 8,
       "seed": null,
       "projected_seed": null,
       "previous_status": null,
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -466,52 +420,6 @@
   "qualifying_entries": [
     {
       "player": {
-        "player_id": "amir-omarkhanov",
-        "name": "Amir Omarkhanov",
-        "nationality": "KAZ",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "QDA",
-      "entry_rank": null,
-      "current_rank": 730,
-      "alternate_position": null,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
-        "source_type": "trusted_secondary",
-        "collector": "live_tennis_schedule_snapshot"
-      }
-    },
-    {
-      "player": {
-        "player_id": "artur-kukasian",
-        "name": "Artur Kukasian",
-        "nationality": "RUS",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "QDA",
-      "entry_rank": null,
-      "current_rank": 745,
-      "alternate_position": null,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
-        "source_type": "trusted_secondary",
-        "collector": "live_tennis_schedule_snapshot"
-      }
-    },
-    {
-      "player": {
         "player_id": "arda-azkara",
         "name": "Arda Azkara",
         "nationality": "TUR",
@@ -520,7 +428,7 @@
       },
       "status": "QDA",
       "entry_rank": null,
-      "current_rank": 751,
+      "current_rank": 772,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -528,7 +436,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -543,7 +451,7 @@
       },
       "status": "QDA",
       "entry_rank": null,
-      "current_rank": 803,
+      "current_rank": 827,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -551,7 +459,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -566,7 +474,7 @@
       },
       "status": "QDA",
       "entry_rank": null,
-      "current_rank": 823,
+      "current_rank": 828,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -574,7 +482,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -589,7 +497,7 @@
       },
       "status": "QDA",
       "entry_rank": null,
-      "current_rank": 845,
+      "current_rank": 833,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -597,7 +505,30 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
+        "source_type": "trusted_secondary",
+        "collector": "live_tennis_schedule_snapshot"
+      }
+    },
+    {
+      "player": {
+        "player_id": "matteo-covato",
+        "name": "Matteo Covato",
+        "nationality": "ITA",
+        "atp_id": null,
+        "birth_date": null
+      },
+      "status": "QDA",
+      "entry_rank": null,
+      "current_rank": 854,
+      "alternate_position": null,
+      "seed": null,
+      "projected_seed": null,
+      "previous_status": null,
+      "withdrawn_at": null,
+      "source": {
+        "url": "https://live-tennis.eu/en/atp-schedule",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -612,7 +543,7 @@
       },
       "status": "QDA",
       "entry_rank": null,
-      "current_rank": 857,
+      "current_rank": 863,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -620,53 +551,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
-        "source_type": "trusted_secondary",
-        "collector": "live_tennis_schedule_snapshot"
-      }
-    },
-    {
-      "player": {
-        "player_id": "marcus-walters",
-        "name": "Marcus Walters",
-        "nationality": "GBR",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "QDA",
-      "entry_rank": null,
-      "current_rank": 895,
-      "alternate_position": null,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
-        "source_type": "trusted_secondary",
-        "collector": "live_tennis_schedule_snapshot"
-      }
-    },
-    {
-      "player": {
-        "player_id": "william-jansen",
-        "name": "William Jansen",
-        "nationality": "GBR",
-        "atp_id": null,
-        "birth_date": null
-      },
-      "status": "QDA",
-      "entry_rank": null,
-      "current_rank": 899,
-      "alternate_position": null,
-      "seed": null,
-      "projected_seed": null,
-      "previous_status": null,
-      "withdrawn_at": null,
-      "source": {
-        "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -681,7 +566,7 @@
       },
       "status": "QDA",
       "entry_rank": null,
-      "current_rank": 903,
+      "current_rank": 934,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -689,7 +574,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
@@ -704,7 +589,7 @@
       },
       "status": "QDA",
       "entry_rank": null,
-      "current_rank": 964,
+      "current_rank": 947,
       "alternate_position": null,
       "seed": null,
       "projected_seed": null,
@@ -712,7 +597,7 @@
       "withdrawn_at": null,
       "source": {
         "url": "https://live-tennis.eu/en/atp-schedule",
-        "retrieved_at": "2026-12-14T01:55:33.727535Z",
+        "retrieved_at": "2026-12-15T07:40:36.497590Z",
         "source_type": "trusted_secondary",
         "collector": "live_tennis_schedule_snapshot"
       }
