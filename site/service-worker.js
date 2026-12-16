@@ -1,4 +1,4 @@
-const CACHE_NAME = "tennis-entry-watch-e13d401f3c9d";
+const CACHE_NAME = "tennis-entry-watch-1d110b2c7a93";
 const PRECACHE_URLS = [
   "./archive/index.html",
   "./assets/icons/apple-touch-icon.png",
