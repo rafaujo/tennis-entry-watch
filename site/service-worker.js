@@ -1,4 +1,4 @@
-const CACHE_NAME = "tennis-entry-watch-2253a118ee5c";
+const CACHE_NAME = "tennis-entry-watch-e13d401f3c9d";
 const PRECACHE_URLS = [
   "./archive/index.html",
   "./assets/icons/apple-touch-icon.png",
@@ -17,6 +17,8 @@ const PRECACHE_URLS = [
   "./tournaments/aon-open-challenger-2026.html",
   "./tournaments/atp-finals-2026.html",
   "./tournaments/augsburg-challenger-2026.html",
+  "./tournaments/bangkok-open-iii-2026.html",
+  "./tournaments/bangkok-open-iv-2026.html",
   "./tournaments/blumenau-open-2026.html",
   "./tournaments/braga-open-2026.html",
   "./tournaments/brest-open-2026.html",
@@ -87,8 +89,6 @@ const PRECACHE_URLS = [
   "./tournaments/monastir-open-iii-2026.html",
   "./tournaments/ningbo-challenger-2026.html",
   "./tournaments/no-open-2026.html",
-  "./tournaments/nonthaburi-challenger-iii-2026.html",
-  "./tournaments/nonthaburi-challenger-iv-2026.html",
   "./tournaments/nsw-open-2026.html",
   "./tournaments/olbia-challenger-2026.html",
   "./tournaments/open-de-rennes-2026.html",

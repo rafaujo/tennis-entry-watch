@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "retrieved_at": "2026-12-12T03:22:56.626076Z",
+  "retrieved_at": "2026-12-16T04:45:42.984540Z",
   "tracking_started_at": "2026-08-12",
   "sources": [
     {
@@ -58,6 +58,40 @@
       "source_type": "trusted_secondary",
       "draw_page_url": "https://en.wikipedia.org/wiki/2026_BNC_Tennis_Open_–_Singles",
       "event_page_url": "https://en.wikipedia.org/wiki/2026_BNC_Tennis_Open"
+    },
+    {
+      "tournament": {
+        "tournament_id": "bangkok-open-i-2026",
+        "name": "Bangkok Open I",
+        "year": 2026,
+        "start_date": "2026-01-05",
+        "end_date": "2026-01-11",
+        "category": "Challenger 50",
+        "surface": "Hard",
+        "location": {
+          "city": "Nonthaburi",
+          "country": "Thailand"
+        },
+        "main_draw_size": 32,
+        "qualifying_draw_size": 24,
+        "main_draw_qualifier_slots": 6,
+        "main_draw_wildcard_slots": 3,
+        "qualifying_wildcard_slots": 4,
+        "draw_published": false,
+        "draw_url": null,
+        "qualifying_list_published": false,
+        "entry_list_date": null,
+        "entry_ranking_date": null,
+        "status": "upcoming"
+      },
+      "schedule_aliases": [
+        "Nonthaburi",
+        "Bangkok Open I"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
+      "source_type": "trusted_secondary",
+      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_–_Singles",
+      "event_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger"
     },
     {
       "tournament": {
@@ -197,40 +231,6 @@
     },
     {
       "tournament": {
-        "tournament_id": "nonthaburi-challenger-2026",
-        "name": "Nonthaburi Challenger",
-        "year": 2026,
-        "start_date": "2026-01-05",
-        "end_date": "2026-01-11",
-        "category": "Challenger 50",
-        "surface": "Hard",
-        "location": {
-          "city": "Nonthaburi",
-          "country": "Thailand"
-        },
-        "main_draw_size": 32,
-        "qualifying_draw_size": 24,
-        "main_draw_qualifier_slots": 6,
-        "main_draw_wildcard_slots": 3,
-        "qualifying_wildcard_slots": 4,
-        "draw_published": false,
-        "draw_url": null,
-        "qualifying_list_published": false,
-        "entry_list_date": null,
-        "entry_ranking_date": null,
-        "status": "upcoming"
-      },
-      "schedule_aliases": [
-        "Nonthaburi",
-        "Nonthaburi Challenger"
-      ],
-      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
-      "source_type": "trusted_secondary",
-      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_–_Singles",
-      "event_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger"
-    },
-    {
-      "tournament": {
         "tournament_id": "adelaide-international-2026",
         "name": "Adelaide International",
         "year": 2026,
@@ -299,6 +299,40 @@
     },
     {
       "tournament": {
+        "tournament_id": "bangkok-open-ii-2026",
+        "name": "Bangkok Open II",
+        "year": 2026,
+        "start_date": "2026-01-12",
+        "end_date": "2026-01-18",
+        "category": "Challenger 75",
+        "surface": "Hard",
+        "location": {
+          "city": "Nonthaburi",
+          "country": "Thailand"
+        },
+        "main_draw_size": 32,
+        "qualifying_draw_size": 24,
+        "main_draw_qualifier_slots": 6,
+        "main_draw_wildcard_slots": 3,
+        "qualifying_wildcard_slots": 4,
+        "draw_published": false,
+        "draw_url": null,
+        "qualifying_list_published": false,
+        "entry_list_date": null,
+        "entry_ranking_date": null,
+        "status": "upcoming"
+      },
+      "schedule_aliases": [
+        "Nonthaburi",
+        "Bangkok Open II"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
+      "source_type": "trusted_secondary",
+      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_II_–_Singles",
+      "event_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_II"
+    },
+    {
+      "tournament": {
         "tournament_id": "challenger-aat-2026",
         "name": "Challenger AAT",
         "year": 2026,
@@ -364,40 +398,6 @@
       "source_type": "trusted_secondary",
       "draw_page_url": "https://en.wikipedia.org/wiki/2026_Glasgow_Challenger_–_Singles",
       "event_page_url": "https://en.wikipedia.org/wiki/2026_Glasgow_Challenger"
-    },
-    {
-      "tournament": {
-        "tournament_id": "nonthaburi-challenger-ii-2026",
-        "name": "Nonthaburi Challenger II",
-        "year": 2026,
-        "start_date": "2026-01-12",
-        "end_date": "2026-01-18",
-        "category": "Challenger 75",
-        "surface": "Hard",
-        "location": {
-          "city": "Nonthaburi",
-          "country": "Thailand"
-        },
-        "main_draw_size": 32,
-        "qualifying_draw_size": 24,
-        "main_draw_qualifier_slots": 6,
-        "main_draw_wildcard_slots": 3,
-        "qualifying_wildcard_slots": 4,
-        "draw_published": false,
-        "draw_url": null,
-        "qualifying_list_published": false,
-        "entry_list_date": null,
-        "entry_ranking_date": null,
-        "status": "upcoming"
-      },
-      "schedule_aliases": [
-        "Nonthaburi",
-        "Nonthaburi Challenger II"
-      ],
-      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
-      "source_type": "trusted_secondary",
-      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_II_–_Singles",
-      "event_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_II"
     },
     {
       "tournament": {
@@ -10588,6 +10588,40 @@
     },
     {
       "tournament": {
+        "tournament_id": "bangkok-open-iii-2026",
+        "name": "Bangkok Open III",
+        "year": 2026,
+        "start_date": "2026-12-07",
+        "end_date": "2026-12-13",
+        "category": "Challenger 50",
+        "surface": "Hard",
+        "location": {
+          "city": "Nonthaburi",
+          "country": "Thailand"
+        },
+        "main_draw_size": 32,
+        "qualifying_draw_size": 24,
+        "main_draw_qualifier_slots": 6,
+        "main_draw_wildcard_slots": 3,
+        "qualifying_wildcard_slots": 4,
+        "draw_published": false,
+        "draw_url": null,
+        "qualifying_list_published": false,
+        "entry_list_date": null,
+        "entry_ranking_date": null,
+        "status": "upcoming"
+      },
+      "schedule_aliases": [
+        "Nonthaburi",
+        "Bangkok Open III"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
+      "source_type": "trusted_secondary",
+      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_III_–_Singles",
+      "event_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_III"
+    },
+    {
+      "tournament": {
         "tournament_id": "corcovado-tennis-open-2026",
         "name": "Corcovado Tennis Open",
         "year": 2026,
@@ -10758,40 +10792,6 @@
     },
     {
       "tournament": {
-        "tournament_id": "nonthaburi-challenger-iii-2026",
-        "name": "Nonthaburi Challenger III",
-        "year": 2026,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-13",
-        "category": "Challenger 50",
-        "surface": "Hard",
-        "location": {
-          "city": "Nonthaburi",
-          "country": "Thailand"
-        },
-        "main_draw_size": 32,
-        "qualifying_draw_size": 24,
-        "main_draw_qualifier_slots": 6,
-        "main_draw_wildcard_slots": 3,
-        "qualifying_wildcard_slots": 4,
-        "draw_published": false,
-        "draw_url": null,
-        "qualifying_list_published": false,
-        "entry_list_date": null,
-        "entry_ranking_date": null,
-        "status": "upcoming"
-      },
-      "schedule_aliases": [
-        "Nonthaburi",
-        "Nonthaburi Challenger III"
-      ],
-      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
-      "source_type": "trusted_secondary",
-      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_III_–_Singles",
-      "event_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_III"
-    },
-    {
-      "tournament": {
         "tournament_id": "a-rete-park-challenger-2026",
         "name": "A-Rete Park Challenger",
         "year": 2026,
@@ -10823,6 +10823,40 @@
       "source_type": "trusted_secondary",
       "draw_page_url": "https://en.wikipedia.org/wiki/2026_A-Rete_Park_Challenger_–_Singles",
       "event_page_url": "https://en.wikipedia.org/wiki/2026_A-Rete_Park_Challenger"
+    },
+    {
+      "tournament": {
+        "tournament_id": "bangkok-open-iv-2026",
+        "name": "Bangkok Open IV",
+        "year": 2026,
+        "start_date": "2026-12-14",
+        "end_date": "2026-12-20",
+        "category": "Challenger 50",
+        "surface": "Hard",
+        "location": {
+          "city": "Nonthaburi",
+          "country": "Thailand"
+        },
+        "main_draw_size": 32,
+        "qualifying_draw_size": 24,
+        "main_draw_qualifier_slots": 6,
+        "main_draw_wildcard_slots": 3,
+        "qualifying_wildcard_slots": 4,
+        "draw_published": false,
+        "draw_url": null,
+        "qualifying_list_published": false,
+        "entry_list_date": null,
+        "entry_ranking_date": null,
+        "status": "upcoming"
+      },
+      "schedule_aliases": [
+        "Nonthaburi",
+        "Bangkok Open IV"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
+      "source_type": "trusted_secondary",
+      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_IV_–_Singles",
+      "event_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_IV"
     },
     {
       "tournament": {
@@ -10891,40 +10925,6 @@
       "source_type": "trusted_secondary",
       "draw_page_url": "https://en.wikipedia.org/wiki/2026_La_Paz_Open_II_–_Singles",
       "event_page_url": "https://en.wikipedia.org/wiki/2026_La_Paz_Open_II"
-    },
-    {
-      "tournament": {
-        "tournament_id": "nonthaburi-challenger-iv-2026",
-        "name": "Nonthaburi Challenger IV",
-        "year": 2026,
-        "start_date": "2026-12-14",
-        "end_date": "2026-12-20",
-        "category": "Challenger 50",
-        "surface": "Hard",
-        "location": {
-          "city": "Nonthaburi",
-          "country": "Thailand"
-        },
-        "main_draw_size": 32,
-        "qualifying_draw_size": 24,
-        "main_draw_qualifier_slots": 6,
-        "main_draw_wildcard_slots": 3,
-        "qualifying_wildcard_slots": 4,
-        "draw_published": false,
-        "draw_url": null,
-        "qualifying_list_published": false,
-        "entry_list_date": null,
-        "entry_ranking_date": null,
-        "status": "upcoming"
-      },
-      "schedule_aliases": [
-        "Nonthaburi",
-        "Nonthaburi Challenger IV"
-      ],
-      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Challenger_Tour",
-      "source_type": "trusted_secondary",
-      "draw_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_IV_–_Singles",
-      "event_page_url": "https://en.wikipedia.org/wiki/2026_Nonthaburi_Challenger_IV"
     }
   ]
 }
