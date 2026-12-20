@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-19T19:50:33.533988Z",
+  "retrieved_at": "2026-12-20T00:59:10.175127Z",
   "ranking_source": "https://live-tennis.eu/en/atp-live-ranking",
   "schedule_source": "https://live-tennis.eu/en/atp-schedule",
   "rankings": [
@@ -1318,80 +1318,80 @@
       "rank": 219
     },
     {
+      "name": "Oriol Roca Batalla",
+      "nation": "ESP",
+      "points": 260,
+      "rank": 220
+    },
+    {
       "name": "Braden Shick",
       "nation": "USA",
       "points": 257,
-      "rank": 220
+      "rank": 221
     },
     {
       "name": "Colton Smith",
       "nation": "USA",
       "points": 256,
-      "rank": 221
+      "rank": 222
     },
     {
       "name": "Raúl Brancaccio",
       "nation": "ITA",
       "points": 256,
-      "rank": 222
+      "rank": 223
     },
     {
       "name": "Liam Broady",
       "nation": "GBR",
       "points": 255,
-      "rank": 223
+      "rank": 224
     },
     {
       "name": "Remy Bertola",
       "nation": "SUI",
       "points": 255,
-      "rank": 224
+      "rank": 225
     },
     {
       "name": "Ilya Ivashka",
       "nation": "BLR",
       "points": 254,
-      "rank": 225
+      "rank": 226
     },
     {
       "name": "Aidan Mayo",
       "nation": "USA",
       "points": 254,
-      "rank": 226
+      "rank": 227
     },
     {
       "name": "Thiago Monteiro",
       "nation": "BRA",
       "points": 253,
-      "rank": 227
+      "rank": 228
     },
     {
       "name": "Alex Barrena",
       "nation": "ARG",
       "points": 253,
-      "rank": 228
+      "rank": 229
     },
     {
       "name": "Stefan Kozlov",
       "nation": "USA",
       "points": 251,
-      "rank": 229
+      "rank": 230
     },
     {
       "name": "Genaro Alberto Olivieri",
       "nation": "ARG",
       "points": 250,
-      "rank": 230
+      "rank": 231
     },
     {
       "name": "Maxim Mrva",
       "nation": "CZE",
-      "points": 249,
-      "rank": 231
-    },
-    {
-      "name": "Oriol Roca Batalla",
-      "nation": "ESP",
       "points": 249,
       "rank": 232
     },
@@ -7338,7 +7338,9 @@
       "name": "Sascha Gueymard Wayenburg",
       "nation": "FRA",
       "rank": 173,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Marco Cecchinato",
@@ -7364,7 +7366,9 @@
       "name": "Mika Brunold",
       "nation": "SUI",
       "rank": 177,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Stefano Travaglia",
@@ -7382,7 +7386,9 @@
       "name": "Iñaki Montes De La Torre",
       "nation": "ESP",
       "rank": 180,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "João Lucas Reis Da Silva",
@@ -7438,19 +7444,25 @@
       "name": "Jack Pinnington Jones",
       "nation": "GBR",
       "rank": 188,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Kilian Feldbausch",
       "nation": "SUI",
       "rank": 189,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Matthew Dellavedova",
       "nation": "AUS",
       "rank": 190,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Alexis Galarneau",
@@ -7534,7 +7546,9 @@
       "name": "Henry Searle",
       "nation": "GBR",
       "rank": 202,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "J.J. Wolf",
@@ -7568,36 +7582,48 @@
       "name": "Daniil Glinka",
       "nation": "EST",
       "rank": 207,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
+    },
+    {
+      "name": "Marat Sharipov",
+      "nation": "RUS",
+      "rank": 208,
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Lautaro Midon",
       "nation": "ARG",
-      "rank": 208,
+      "rank": 209,
       "events": []
     },
     {
       "name": "Marvin Möller",
       "nation": "GER",
-      "rank": 209,
-      "events": []
+      "rank": 210,
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Juan Carlos Prado Angelo",
       "nation": "BOL",
-      "rank": 210,
+      "rank": 211,
       "events": []
     },
     {
       "name": "Facundo Mena",
       "nation": "ARG",
-      "rank": 211,
+      "rank": 212,
       "events": []
     },
     {
       "name": "Rio Noguchi",
       "nation": "JPN",
-      "rank": 212,
+      "rank": 213,
       "events": [
         "Noumea"
       ]
@@ -7605,28 +7631,22 @@
     {
       "name": "Oliver Tarvet",
       "nation": "GBR",
-      "rank": 213,
+      "rank": 214,
       "events": []
     },
     {
       "name": "Pol Martín Tiffon",
       "nation": "ESP",
-      "rank": 214,
+      "rank": 215,
       "events": []
     },
     {
       "name": "Kimmer Coppejans",
       "nation": "BEL",
-      "rank": 215,
+      "rank": 216,
       "events": [
         "Bengaluru"
       ]
-    },
-    {
-      "name": "Marat Sharipov",
-      "nation": "RUS",
-      "rank": 216,
-      "events": []
     },
     {
       "name": "Felipe Meligeni Alves",
@@ -7649,15 +7669,13 @@
       ]
     },
     {
-      "name": "Braden Shick",
-      "nation": "USA",
+      "name": "Oriol Roca Batalla",
+      "nation": "ESP",
       "rank": 220,
-      "events": [
-        "Noumea"
-      ]
+      "events": []
     },
     {
-      "name": "Colton Smith",
+      "name": "Braden Shick",
       "nation": "USA",
       "rank": 221,
       "events": [
@@ -7665,72 +7683,76 @@
       ]
     },
     {
+      "name": "Colton Smith",
+      "nation": "USA",
+      "rank": 222,
+      "events": [
+        "Noumea"
+      ]
+    },
+    {
       "name": "Raúl Brancaccio",
       "nation": "ITA",
-      "rank": 222,
+      "rank": 223,
       "events": []
     },
     {
       "name": "Liam Broady",
       "nation": "GBR",
-      "rank": 223,
+      "rank": 224,
       "events": []
     },
     {
       "name": "Remy Bertola",
       "nation": "SUI",
-      "rank": 224,
-      "events": []
+      "rank": 225,
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Ilya Ivashka",
       "nation": "BLR",
-      "rank": 225,
+      "rank": 226,
       "events": []
     },
     {
       "name": "Aidan Mayo",
       "nation": "USA",
-      "rank": 226,
+      "rank": 227,
       "events": []
     },
     {
       "name": "Thiago Monteiro",
       "nation": "BRA",
-      "rank": 227,
+      "rank": 228,
       "events": []
     },
     {
       "name": "Alex Barrena",
       "nation": "ARG",
-      "rank": 228,
+      "rank": 229,
       "events": []
     },
     {
       "name": "Stefan Kozlov",
       "nation": "USA",
-      "rank": 229,
+      "rank": 230,
       "events": []
     },
     {
       "name": "Genaro Alberto Olivieri",
       "nation": "ARG",
-      "rank": 230,
+      "rank": 231,
       "events": []
     },
     {
       "name": "Maxim Mrva",
       "nation": "CZE",
-      "rank": 231,
+      "rank": 232,
       "events": [
         "Canberra"
       ]
-    },
-    {
-      "name": "Oriol Roca Batalla",
-      "nation": "ESP",
-      "rank": 232,
-      "events": []
     },
     {
       "name": "Alex Bolt",
@@ -7788,7 +7810,9 @@
       "name": "Luca Nardi",
       "nation": "ITA",
       "rank": 240,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Max Hans Rehberg",
@@ -7816,7 +7840,9 @@
       "name": "Federico Agustin Gomez",
       "nation": "ARG",
       "rank": 244,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Pierre Hugues Herbert",
@@ -7848,7 +7874,9 @@
       "name": "Philip Henning",
       "nation": "RSA",
       "rank": 249,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Maks Kaśnikowski",
@@ -8030,9 +8058,17 @@
       "events": []
     },
     {
+      "name": "Nicolás Kicker",
+      "nation": "ARG",
+      "rank": 275,
+      "events": [
+        "Los Angeles"
+      ]
+    },
+    {
       "name": "Yi Zhou",
       "nation": "CHN",
-      "rank": 275,
+      "rank": 276,
       "events": [
         "Nottingham 1"
       ]
@@ -8040,61 +8076,59 @@
     {
       "name": "Cezar Crețu",
       "nation": "ROU",
-      "rank": 276,
+      "rank": 277,
       "events": []
     },
     {
       "name": "Petr Bar Biryukov",
       "nation": "RUS",
-      "rank": 277,
+      "rank": 278,
       "events": [
         "Bengaluru"
       ]
     },
     {
+      "name": "Svyatoslav Gulin",
+      "nation": "RUS",
+      "rank": 279,
+      "events": []
+    },
+    {
       "name": "Alexander Ritschard",
       "nation": "SUI",
-      "rank": 278,
+      "rank": 280,
       "events": []
     },
     {
       "name": "Luis Carlos Alvarez",
       "nation": "MEX",
-      "rank": 279,
+      "rank": 281,
       "events": []
     },
     {
       "name": "Buvaysar Gadamauri",
       "nation": "BEL",
-      "rank": 280,
+      "rank": 282,
       "events": [
         "Nottingham 1"
       ]
     },
     {
-      "name": "Nicolás Kicker",
-      "nation": "ARG",
-      "rank": 281,
-      "events": [
-        "Los Angeles"
-      ]
-    },
-    {
       "name": "Hayato Matsuoka",
       "nation": "JPN",
-      "rank": 282,
+      "rank": 283,
       "events": []
     },
     {
       "name": "Reilly Opelka",
       "nation": "USA",
-      "rank": 283,
+      "rank": 284,
       "events": []
     },
     {
       "name": "Max Basing",
       "nation": "GBR",
-      "rank": 284,
+      "rank": 285,
       "events": [
         "Nottingham 1"
       ]
@@ -8102,24 +8136,18 @@
     {
       "name": "Mili Poljičak",
       "nation": "CRO",
-      "rank": 285,
+      "rank": 286,
       "events": []
     },
     {
       "name": "Hynek Bartoň",
       "nation": "CZE",
-      "rank": 286,
+      "rank": 287,
       "events": []
     },
     {
       "name": "Zdeněk Kolář",
       "nation": "CZE",
-      "rank": 287,
-      "events": []
-    },
-    {
-      "name": "Svyatoslav Gulin",
-      "nation": "RUS",
       "rank": 288,
       "events": []
     },
@@ -8135,7 +8163,9 @@
       "name": "Gonzalo Villanueva",
       "nation": "ARG",
       "rank": 290,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Petr Nesterov",
@@ -8181,7 +8211,9 @@
       "name": "Masamichi Imamura",
       "nation": "JPN",
       "rank": 297,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Nick Hardt",
@@ -8427,21 +8459,31 @@
       ]
     },
     {
+      "name": "Juan Pablo Ficovich",
+      "nation": "ARG",
+      "rank": 333,
+      "events": [
+        "Los Angeles"
+      ]
+    },
+    {
       "name": "James McCabe",
       "nation": "AUS",
-      "rank": 333,
-      "events": []
+      "rank": 334,
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Anton Matusevich",
       "nation": "GBR",
-      "rank": 334,
+      "rank": 335,
       "events": []
     },
     {
       "name": "Sandro Kopp",
       "nation": "AUT",
-      "rank": 335,
+      "rank": 336,
       "events": [
         "Marrakech",
         "Agadir"
@@ -8450,7 +8492,7 @@
     {
       "name": "Florent Bax",
       "nation": "FRA",
-      "rank": 336,
+      "rank": 337,
       "events": [
         "Bali 5",
         "Bali",
@@ -8460,19 +8502,19 @@
     {
       "name": "Cruz Hewitt",
       "nation": "AUS",
-      "rank": 337,
+      "rank": 338,
       "events": []
     },
     {
       "name": "Samuele Pieri",
       "nation": "ITA",
-      "rank": 338,
+      "rank": 339,
       "events": []
     },
     {
       "name": "Arthur Nagel",
       "nation": "FRA",
-      "rank": 339,
+      "rank": 340,
       "events": [
         "Hazebrouck"
       ]
@@ -8480,7 +8522,7 @@
     {
       "name": "Jay Clarke",
       "nation": "GBR",
-      "rank": 340,
+      "rank": 341,
       "events": [
         "Marrakech",
         "Agadir"
@@ -8489,19 +8531,25 @@
     {
       "name": "Laurent Lokoli",
       "nation": "FRA",
-      "rank": 341,
+      "rank": 342,
+      "events": []
+    },
+    {
+      "name": "Mateus Alves",
+      "nation": "BRA",
+      "rank": 343,
       "events": []
     },
     {
       "name": "Matthew William Donald",
       "nation": "CZE",
-      "rank": 342,
+      "rank": 344,
       "events": []
     },
     {
       "name": "Andres Martin",
       "nation": "USA",
-      "rank": 343,
+      "rank": 345,
       "events": [
         "Bengaluru"
       ]
@@ -8509,7 +8557,7 @@
     {
       "name": "Franco Agamenone",
       "nation": "ITA",
-      "rank": 344,
+      "rank": 346,
       "events": [
         "Los Angeles"
       ]
@@ -8517,7 +8565,7 @@
     {
       "name": "Carl Emil Overbeck",
       "nation": "DEN",
-      "rank": 345,
+      "rank": 347,
       "events": [
         "Nottingham 1"
       ]
@@ -8525,7 +8573,7 @@
     {
       "name": "Max Schönhaus",
       "nation": "GER",
-      "rank": 346,
+      "rank": 348,
       "events": [
         "Hazebrouck"
       ]
@@ -8533,13 +8581,13 @@
     {
       "name": "Kasidit Samrej",
       "nation": "THA",
-      "rank": 347,
+      "rank": 349,
       "events": []
     },
     {
       "name": "Florian Broska",
       "nation": "GER",
-      "rank": 348,
+      "rank": 350,
       "events": [
         "United Cup"
       ]
@@ -8547,33 +8595,25 @@
     {
       "name": "Sebastian Sorger",
       "nation": "AUT",
-      "rank": 349,
+      "rank": 351,
       "events": []
     },
     {
       "name": "Jie Cui",
       "nation": "CHN",
-      "rank": 350,
+      "rank": 352,
       "events": []
     },
     {
       "name": "Christian Langmo",
       "nation": "USA",
-      "rank": 351,
+      "rank": 353,
       "events": []
-    },
-    {
-      "name": "Juan Pablo Ficovich",
-      "nation": "ARG",
-      "rank": 352,
-      "events": [
-        "Los Angeles"
-      ]
     },
     {
       "name": "Oliver Crawford",
       "nation": "GBR",
-      "rank": 353,
+      "rank": 354,
       "events": [
         "Bengaluru"
       ]
@@ -8581,7 +8621,7 @@
     {
       "name": "Daniel Elahi Galán",
       "nation": "COL",
-      "rank": 354,
+      "rank": 355,
       "events": [
         "Los Angeles"
       ]
@@ -8589,19 +8629,19 @@
     {
       "name": "Alibek Kachmazov",
       "nation": "RUS",
-      "rank": 355,
+      "rank": 356,
       "events": []
     },
     {
       "name": "Frederico Ferreira Silva",
       "nation": "POR",
-      "rank": 356,
+      "rank": 357,
       "events": []
     },
     {
       "name": "Moez Echargui",
       "nation": "TUN",
-      "rank": 357,
+      "rank": 358,
       "events": [
         "Bali",
         "Bengaluru"
@@ -8610,7 +8650,7 @@
     {
       "name": "Daniel Masur",
       "nation": "GER",
-      "rank": 358,
+      "rank": 359,
       "events": [
         "Nottingham 1"
       ]
@@ -8618,19 +8658,19 @@
     {
       "name": "Max Wiskandt",
       "nation": "GER",
-      "rank": 359,
+      "rank": 360,
       "events": []
     },
     {
       "name": "Duje Ajduković",
       "nation": "CRO",
-      "rank": 360,
+      "rank": 361,
       "events": []
     },
     {
       "name": "Karan Singh",
       "nation": "IND",
-      "rank": 361,
+      "rank": 362,
       "events": [
         "Bengaluru"
       ]
@@ -8638,46 +8678,44 @@
     {
       "name": "Yaroslav Demin",
       "nation": "RUS",
-      "rank": 362,
+      "rank": 363,
       "events": []
     },
     {
       "name": "Yuta Shimizu",
       "nation": "JPN",
-      "rank": 363,
-      "events": []
+      "rank": 364,
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Jake Delaney",
       "nation": "AUS",
-      "rank": 364,
-      "events": []
+      "rank": 365,
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Raphaël Pérot",
       "nation": "FRA",
-      "rank": 365,
+      "rank": 366,
       "events": []
     },
     {
       "name": "Eliakim Coulibaly",
       "nation": "CIV",
-      "rank": 366,
+      "rank": 367,
       "events": []
     },
     {
       "name": "Murphy Cassone",
       "nation": "USA",
-      "rank": 367,
+      "rank": 368,
       "events": [
         "Nottingham 1"
       ]
-    },
-    {
-      "name": "Mateus Alves",
-      "nation": "BRA",
-      "rank": 368,
-      "events": []
     },
     {
       "name": "Eduardo Ribeiro",
@@ -8718,37 +8756,52 @@
       ]
     },
     {
+      "name": "Hiroki Moriya",
+      "nation": "JPN",
+      "rank": 375,
+      "events": [
+        "Qual. Nottingham 1"
+      ]
+    },
+    {
       "name": "Sergey Fomin",
       "nation": "UZB",
-      "rank": 375,
+      "rank": 376,
       "events": []
     },
     {
       "name": "Aziz Dougaz",
       "nation": "TUN",
-      "rank": 376,
+      "rank": 377,
       "events": [
-        "Bali"
+        "Bali",
+        "Qual. Noumea"
       ]
     },
     {
       "name": "Paul Jubb",
       "nation": "GBR",
-      "rank": 377,
+      "rank": 378,
       "events": [
         "Nottingham 1"
       ]
     },
     {
+      "name": "Giorgio Tabacco",
+      "nation": "ITA",
+      "rank": 379,
+      "events": []
+    },
+    {
       "name": "Dimitar Kuzmanov",
       "nation": "BUL",
-      "rank": 378,
+      "rank": 380,
       "events": []
     },
     {
       "name": "Andrey Chepelev",
       "nation": "RUS",
-      "rank": 379,
+      "rank": 381,
       "events": [
         "Marrakech",
         "Agadir"
@@ -8757,25 +8810,27 @@
     {
       "name": "Mikhail Kukushkin",
       "nation": "KAZ",
-      "rank": 380,
+      "rank": 382,
       "events": []
     },
     {
       "name": "Tommaso Compagnucci",
       "nation": "ITA",
-      "rank": 381,
+      "rank": 383,
       "events": []
     },
     {
       "name": "Gilles Arnaud Bailly",
       "nation": "BEL",
-      "rank": 382,
-      "events": []
+      "rank": 384,
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Ryan Nijboer",
       "nation": "NED",
-      "rank": 383,
+      "rank": 385,
       "events": [
         "Marrakech"
       ]
@@ -8783,25 +8838,25 @@
     {
       "name": "Juan Cruz Martin Manzano",
       "nation": "ITA",
-      "rank": 384,
+      "rank": 386,
       "events": []
     },
     {
       "name": "Norbert Gombos",
       "nation": "SVK",
-      "rank": 385,
+      "rank": 387,
       "events": []
     },
     {
       "name": "Benjamin Hassan",
       "nation": "LBN",
-      "rank": 386,
+      "rank": 388,
       "events": []
     },
     {
       "name": "Robert Strombachs",
       "nation": "LAT",
-      "rank": 387,
+      "rank": 389,
       "events": [
         "Bali 5",
         "Bali"
@@ -8810,25 +8865,25 @@
     {
       "name": "Jacopo Vasami",
       "nation": "ITA",
-      "rank": 388,
+      "rank": 390,
       "events": []
     },
     {
       "name": "Miguel Damas",
       "nation": "ESP",
-      "rank": 389,
+      "rank": 391,
       "events": []
     },
     {
       "name": "Mika Petković",
       "nation": "GER",
-      "rank": 390,
+      "rank": 392,
       "events": []
     },
     {
       "name": "Henry Bernet",
       "nation": "SUI",
-      "rank": 391,
+      "rank": 393,
       "events": [
         "Nottingham 1"
       ]
@@ -8836,7 +8891,7 @@
     {
       "name": "Ivan Gakhov",
       "nation": "RUS",
-      "rank": 392,
+      "rank": 394,
       "events": [
         "Marrakech",
         "Agadir"
@@ -8845,7 +8900,7 @@
     {
       "name": "Blaise Bicknell",
       "nation": "JAM",
-      "rank": 393,
+      "rank": 395,
       "events": [
         "San Diego"
       ]
@@ -8853,31 +8908,25 @@
     {
       "name": "Sergi Perez Contri",
       "nation": "ESP",
-      "rank": 394,
+      "rank": 396,
       "events": []
     },
     {
       "name": "Miguel Tobon",
       "nation": "COL",
-      "rank": 395,
-      "events": []
-    },
-    {
-      "name": "Hiroki Moriya",
-      "nation": "JPN",
-      "rank": 396,
+      "rank": 397,
       "events": []
     },
     {
       "name": "Tuncay Duran",
       "nation": "TUR",
-      "rank": 397,
+      "rank": 398,
       "events": []
     },
     {
       "name": "Jack Logé",
       "nation": "BEL",
-      "rank": 398,
+      "rank": 399,
       "events": [
         "Hazebrouck"
       ]
@@ -8885,13 +8934,13 @@
     {
       "name": "Jack Kennedy",
       "nation": "USA",
-      "rank": 399,
+      "rank": 400,
       "events": []
     },
     {
       "name": "Bor Artnak",
       "nation": "SLO",
-      "rank": 400,
+      "rank": 401,
       "events": [
         "Ithaca"
       ]
@@ -8899,22 +8948,16 @@
     {
       "name": "Tiago Torres",
       "nation": "POR",
-      "rank": 401,
+      "rank": 402,
       "events": []
     },
     {
       "name": "Ivan Ivanov",
       "nation": "BUL",
-      "rank": 402,
+      "rank": 403,
       "events": [
         "Manacor"
       ]
-    },
-    {
-      "name": "Giorgio Tabacco",
-      "nation": "ITA",
-      "rank": 403,
-      "events": []
     },
     {
       "name": "Oleksii Krutykh",
@@ -8926,7 +8969,9 @@
       "name": "Edward Winter",
       "nation": "AUS",
       "rank": 405,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Juan Estevez",
@@ -8940,7 +8985,9 @@
       "name": "Johannus Monday",
       "nation": "GBR",
       "rank": 407,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Ozan Baris",
@@ -9018,7 +9065,9 @@
       "name": "Mitsuki Wei Kang Leong",
       "nation": "MAS",
       "rank": 418,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Tyler Zink",
@@ -9067,7 +9116,8 @@
       "nation": "UKR",
       "rank": 425,
       "events": [
-        "Bali"
+        "Bali",
+        "Qual. Bengaluru"
       ]
     },
     {
@@ -9080,7 +9130,9 @@
       "name": "Yannik Kelm",
       "nation": "GER",
       "rank": 427,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Nikita Mashtakov",
@@ -9100,7 +9152,9 @@
       "name": "Li Tu",
       "nation": "AUS",
       "rank": 430,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Gabriele Piraino",
@@ -9118,7 +9172,9 @@
       "name": "Hugo Grenier",
       "nation": "FRA",
       "rank": 433,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Robin Bertrand",
@@ -9144,7 +9200,9 @@
       "name": "Moerani Bouzige",
       "nation": "AUS",
       "rank": 437,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Maxime Chazal",
@@ -9180,7 +9238,9 @@
       "name": "Ivan Marrero Curbelo",
       "nation": "ESP",
       "rank": 442,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Olle Wallin",
@@ -9231,7 +9291,9 @@
       "name": "Dhakshineswar Suresh",
       "nation": "IND",
       "rank": 449,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Kenta Miyoshi",
@@ -9389,7 +9451,9 @@
       "name": "Evan Zhu",
       "nation": "USA",
       "rank": 471,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Branko Djurić",
@@ -9492,7 +9556,9 @@
       "name": "Lukáš Pokorný",
       "nation": "SVK",
       "rank": 486,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "César Bouchelaghem",
@@ -9504,7 +9570,9 @@
       "name": "Eero Vasa",
       "nation": "FIN",
       "rank": 488,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Andrej Martin",
@@ -9516,7 +9584,9 @@
       "name": "Naoya Honda",
       "nation": "JPN",
       "rank": 490,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Lorenzo Joaquín Rodríguez",
@@ -9574,7 +9644,9 @@
       "name": "Isaac Becroft",
       "nation": "NZL",
       "rank": 499,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Vladyslav Orlov",
@@ -9595,13 +9667,17 @@
       "name": "Alafia Ayeni",
       "nation": "USA",
       "rank": 502,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Romain Faucon",
       "nation": "BEL",
       "rank": 503,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Pedro Vives Marcos",
@@ -9623,7 +9699,9 @@
       "name": "Keisuke Saitoh",
       "nation": "JPN",
       "rank": 506,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Saba Purtseladze",
@@ -9637,7 +9715,9 @@
       "name": "George Loffhagen",
       "nation": "GBR",
       "rank": 508,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Guto Miguel",
@@ -9669,7 +9749,9 @@
       "name": "Anton Shepp",
       "nation": "NZL",
       "rank": 513,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Emile Hudd",
@@ -9795,13 +9877,17 @@
       "name": "Alec Deckers",
       "nation": "NED",
       "rank": 531,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Millen Hurrion",
       "nation": "GBR",
       "rank": 532,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Dušan Obradović",
@@ -9858,7 +9944,9 @@
       "name": "Carlos Taberner",
       "nation": "ESP",
       "rank": 540,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Oliver Bonding",
@@ -9957,7 +10045,9 @@
       "name": "Dev Javia",
       "nation": "IND",
       "rank": 555,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Maximo Zeitune",
@@ -10097,13 +10187,17 @@
       "name": "Dimitris Sakellaridis",
       "nation": "GRE",
       "rank": 575,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Cosme Rolland De Ravel",
       "nation": "FRA",
       "rank": 576,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Bryce Nakashima",
@@ -10115,7 +10209,9 @@
       "name": "Beibit Zhukayev",
       "nation": "KAZ",
       "rank": 578,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Rigele Te",
@@ -10139,13 +10235,17 @@
       "name": "Maxime Janvier",
       "nation": "FRA",
       "rank": 582,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Alexander Donski",
       "nation": "BUL",
       "rank": 583,
-      "events": []
+      "events": [
+        "Qual. Canberra"
+      ]
     },
     {
       "name": "Yasutaka Uchiyama",
@@ -10251,7 +10351,9 @@
       "name": "Rudolf Molleker",
       "nation": "GER",
       "rank": 600,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "John Hallquist Lithen",
@@ -10305,7 +10407,9 @@
       "name": "Nino Ehrenschneider",
       "nation": "GER",
       "rank": 608,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Paul Inchauspe",
@@ -10325,7 +10429,8 @@
       "rank": 611,
       "events": [
         "Bali 5",
-        "Bali"
+        "Bali",
+        "Qual. Bengaluru"
       ]
     },
     {
@@ -10340,7 +10445,9 @@
       "name": "Radu Albot",
       "nation": "MDA",
       "rank": 613,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Yun seong Chung",
@@ -10428,7 +10535,9 @@
       "name": "Tai Sach",
       "nation": "AUS",
       "rank": 626,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Jordan Thompson",
@@ -10440,13 +10549,17 @@
       "name": "Hyeon Chung",
       "nation": "KOR",
       "rank": 628,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Jacob Bradshaw",
       "nation": "AUS",
       "rank": 629,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Kristijan Juhas",
@@ -10565,7 +10678,8 @@
       "nation": "JPN",
       "rank": 647,
       "events": [
-        "Bali"
+        "Bali",
+        "Qual. Bengaluru"
       ]
     },
     {
@@ -10593,7 +10707,9 @@
       "name": "Sidharth Rawat",
       "nation": "IND",
       "rank": 651,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Alex Rybakov",
@@ -10607,7 +10723,8 @@
       "rank": 653,
       "events": [
         "Monastir 54",
-        "Monastir"
+        "Monastir",
+        "Qual. Nottingham 1"
       ]
     },
     {
@@ -10654,7 +10771,9 @@
       "name": "Kokoro Isomura",
       "nation": "JPN",
       "rank": 660,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Samuel Heredia",
@@ -10688,7 +10807,8 @@
       "rank": 665,
       "events": [
         "Bali 5",
-        "Bali"
+        "Bali",
+        "Qual. Bengaluru"
       ]
     },
     {
@@ -10711,7 +10831,8 @@
       "rank": 668,
       "events": [
         "Bali 5",
-        "Bali"
+        "Bali",
+        "Qual. Bengaluru"
       ]
     },
     {
@@ -10747,7 +10868,9 @@
       "name": "Manish Sureshkumar",
       "nation": "IND",
       "rank": 673,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Tomasz Berkieta",
@@ -10838,13 +10961,17 @@
       "name": "Pavle Marinkov",
       "nation": "AUS",
       "rank": 687,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Bastián Malla",
       "nation": "CHI",
       "rank": 688,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "David Goffin",
@@ -10914,7 +11041,9 @@
       "name": "Wilson Leite",
       "nation": "BRA",
       "rank": 699,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Pawit Sornlaksup",
@@ -11185,7 +11314,9 @@
       "name": "Tomás Martínez",
       "nation": "ARG",
       "rank": 739,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Kirill Kivattsev",
@@ -11258,7 +11389,9 @@
       "name": "Filip Pieczonka",
       "nation": "POL",
       "rank": 749,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Alessandro Pecci",
@@ -11366,7 +11499,9 @@
       "name": "S D Prajwal Dev",
       "nation": "IND",
       "rank": 765,
-      "events": []
+      "events": [
+        "Qual. Bengaluru"
+      ]
     },
     {
       "name": "Kuan Yi Lee",
@@ -11495,7 +11630,9 @@
       "name": "Taisei Ichikawa",
       "nation": "JPN",
       "rank": 783,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Liam Gavrielides",
@@ -11509,7 +11646,9 @@
       "name": "Adhithya Ganesan",
       "nation": "USA",
       "rank": 785,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Jesse Flores",
@@ -11547,7 +11686,9 @@
       "name": "Felipe De Dios",
       "nation": "ARG",
       "rank": 791,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Tianhui Zhang",
@@ -11577,7 +11718,9 @@
       "name": "Shinji Hazawa",
       "nation": "JPN",
       "rank": 795,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Egor Pleshivtsev",
@@ -11609,7 +11752,9 @@
       "name": "Kacper Szymkowiak",
       "nation": "POL",
       "rank": 800,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Patrick Maloney",
@@ -11736,14 +11881,17 @@
       "nation": "JPN",
       "rank": 819,
       "events": [
-        "Qual. Bali"
+        "Qual. Bali",
+        "Qual. Noumea"
       ]
     },
     {
       "name": "Fermin Tenti",
       "nation": "ARG",
       "rank": 820,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Daniil Sarksian",
@@ -11819,7 +11967,9 @@
       "name": "Oscar Brown",
       "nation": "GBR",
       "rank": 831,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Ali Yazdani",
@@ -11865,13 +12015,17 @@
       "name": "Federico Aguilar Cardozo",
       "nation": "URU",
       "rank": 837,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Arklon Huertas Del Pino Cordova",
       "nation": "PER",
       "rank": 838,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Noritaka Koizumi",
@@ -11903,7 +12057,9 @@
       "name": "Joao Vitor Goncalves Ceolin",
       "nation": "BRA",
       "rank": 843,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Finn Murgett",
@@ -11917,7 +12073,8 @@
       "rank": 845,
       "events": [
         "Qual. Bali 5",
-        "Qual. Bali"
+        "Qual. Bali",
+        "Qual. Noumea"
       ]
     },
     {
@@ -12145,7 +12302,9 @@
       "name": "Tadeáš Paroulek",
       "nation": "CZE",
       "rank": 877,
-      "events": []
+      "events": [
+        "Qual. Nottingham 1"
+      ]
     },
     {
       "name": "Raffaele Ciurnelli",
@@ -12241,7 +12400,9 @@
       "name": "José Pereira",
       "nation": "BRA",
       "rank": 893,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Matt Ponchet",
@@ -12279,7 +12440,9 @@
       "name": "Aditya Vishal Balsekar",
       "nation": "IND",
       "rank": 899,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Marcus Walters",
@@ -12371,7 +12534,9 @@
       "name": "Benjamin Torrealba",
       "nation": "CHI",
       "rank": 912,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Nicolas Bruna",
@@ -12510,7 +12675,9 @@
       "name": "Leo Vithoontien",
       "nation": "JPN",
       "rank": 933,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Enzo Kohlmann De Freitas",
@@ -12560,13 +12727,17 @@
       "name": "Fons Van Sambeek",
       "nation": "NED",
       "rank": 941,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Julian Cundom",
       "nation": "ARG",
       "rank": 942,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Alejandro Turriziani Álvarez",
@@ -12773,7 +12944,9 @@
       "name": "Maximilian Figl",
       "nation": "ITA",
       "rank": 973,
-      "events": []
+      "events": [
+        "Qual. Los Angeles"
+      ]
     },
     {
       "name": "Michael Savano",
