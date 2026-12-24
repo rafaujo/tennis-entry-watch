@@ -1,4 +1,4 @@
-const CACHE_NAME = "tennis-entry-watch-2ea2b2fb4291";
+const CACHE_NAME = "tennis-entry-watch-b385dcb0cd56";
 const PRECACHE_URLS = [
   "./archive/index.html",
   "./assets/icons/apple-touch-icon.png",
@@ -87,6 +87,7 @@ const PRECACHE_URLS = [
   "./tournaments/monastir-open-2026.html",
   "./tournaments/monastir-open-ii-2026.html",
   "./tournaments/monastir-open-iii-2026.html",
+  "./tournaments/next-gen-atp-finals-2026.html",
   "./tournaments/ningbo-challenger-2026.html",
   "./tournaments/no-open-2026.html",
   "./tournaments/nsw-open-2026.html",

@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "retrieved_at": "2026-12-16T04:45:42.984540Z",
+  "retrieved_at": "2026-12-24T17:16:27.748714Z",
   "tracking_started_at": "2026-08-12",
   "sources": [
     {
@@ -10789,6 +10789,40 @@
       "source_type": "trusted_secondary",
       "draw_page_url": "https://en.wikipedia.org/wiki/2026_Monastir_Open_III_–_Singles",
       "event_page_url": "https://en.wikipedia.org/wiki/2026_Monastir_Open_III"
+    },
+    {
+      "tournament": {
+        "tournament_id": "next-gen-atp-finals-2026",
+        "name": "Next Gen ATP Finals",
+        "year": 2026,
+        "start_date": "2026-12-09",
+        "end_date": "2026-12-15",
+        "category": "ATP Finals",
+        "surface": "Hard",
+        "location": {
+          "city": "Reggio Calabria",
+          "country": "Italy Next Gen"
+        },
+        "main_draw_size": 8,
+        "qualifying_draw_size": null,
+        "main_draw_qualifier_slots": null,
+        "main_draw_wildcard_slots": 3,
+        "qualifying_wildcard_slots": null,
+        "draw_published": false,
+        "draw_url": null,
+        "qualifying_list_published": false,
+        "entry_list_date": null,
+        "entry_ranking_date": null,
+        "status": "upcoming"
+      },
+      "schedule_aliases": [
+        "Reggio Calabria",
+        "Next Gen ATP Finals"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/2026_ATP_Tour",
+      "source_type": "trusted_secondary",
+      "draw_page_url": null,
+      "event_page_url": "https://en.wikipedia.org/wiki/2026_Next_Gen_ATP_Finals"
     },
     {
       "tournament": {

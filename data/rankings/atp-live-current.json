@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-24T02:39:25.840674Z",
+  "retrieved_at": "2026-12-24T17:16:24.110707Z",
   "ranking_source": "https://live-tennis.eu/en/atp-live-ranking",
   "schedule_source": "https://live-tennis.eu/en/atp-schedule",
   "rankings": [
@@ -1384,7 +1384,7 @@
       "rank": 230
     },
     {
-      "name": "Genaro Alberto Olivieri",
+      "name": "Genaro Olivieri",
       "nation": "ARG",
       "points": 250,
       "rank": 231
@@ -5410,7 +5410,7 @@
       "rank": 901
     },
     {
-      "name": "Aditya Vishal Balsekar",
+      "name": "Aditya Balsekar",
       "nation": "IND",
       "points": 28,
       "rank": 902
@@ -5428,7 +5428,7 @@
       "rank": 904
     },
     {
-      "name": "Agustin Eduardo Cuellar Lorberg",
+      "name": "Agustín Cuéllar",
       "nation": "BOL",
       "points": 27,
       "rank": 905
@@ -5464,7 +5464,7 @@
       "rank": 910
     },
     {
-      "name": "Lars Goran Verwerft",
+      "name": "Lars Verwerft",
       "nation": "BEL",
       "points": 27,
       "rank": 911
@@ -6595,7 +6595,7 @@
       "rank": 64,
       "events": [
         "United Cup",
-        "Qual. Adelaide",
+        "Adelaide",
         "Australian Open"
       ]
     },
@@ -6774,7 +6774,7 @@
       "nation": "AUS",
       "rank": 83,
       "events": [
-        "Qual. Brisbane",
+        "Brisbane",
         "Qual. Adelaide",
         "Australian Open"
       ]
@@ -6925,7 +6925,7 @@
       "nation": "AUS",
       "rank": 99,
       "events": [
-        "Qual. Brisbane",
+        "Brisbane",
         "Australian Open"
       ]
     },
@@ -6995,7 +6995,7 @@
       "nation": "CHN",
       "rank": 107,
       "events": [
-        "Qual. Hong Kong",
+        "Hong Kong",
         "Qual. Australian Open"
       ]
     },
@@ -7182,7 +7182,7 @@
       "nation": "AUS",
       "rank": 128,
       "events": [
-        "Qual. Brisbane",
+        "Brisbane",
         "Australian Open"
       ]
     },
@@ -7200,8 +7200,7 @@
       "nation": "AUS",
       "rank": 130,
       "events": [
-        "Canberra",
-        "Australian Open"
+        "Canberra"
       ]
     },
     {
@@ -7530,7 +7529,9 @@
       "name": "Joel Schwärzler",
       "nation": "AUT",
       "rank": 170,
-      "events": []
+      "events": [
+        "Glasgow"
+      ]
     },
     {
       "name": "Gauthier Onclin",
@@ -8032,7 +8033,7 @@
       "events": []
     },
     {
-      "name": "Genaro Alberto Olivieri",
+      "name": "Genaro Olivieri",
       "nation": "ARG",
       "rank": 231,
       "events": []
@@ -8097,7 +8098,9 @@
       "name": "Juncheng Shang",
       "nation": "CHN",
       "rank": 239,
-      "events": []
+      "events": [
+        "Hong Kong"
+      ]
     },
     {
       "name": "Luca Nardi",
@@ -8860,6 +8863,7 @@
       "nation": "AUS",
       "rank": 340,
       "events": [
+        "Adelaide",
         "Australian Open"
       ]
     },
@@ -9165,10 +9169,7 @@
       "name": "Andrey Chepelev",
       "nation": "RUS",
       "rank": 382,
-      "events": [
-        "Marrakech",
-        "Agadir"
-      ]
+      "events": []
     },
     {
       "name": "Mikhail Kukushkin",
@@ -9463,6 +9464,7 @@
       "nation": "AUS",
       "rank": 423,
       "events": [
+        "Adelaide",
         "Australian Open"
       ]
     },
@@ -10386,7 +10388,9 @@
       "name": "Edoardo Chérié Lignière",
       "nation": "ITA",
       "rank": 552,
-      "events": []
+      "events": [
+        "Qual. Noumea"
+      ]
     },
     {
       "name": "Kaichi Uchida",
@@ -10605,7 +10609,6 @@
       "nation": "FRA",
       "rank": 583,
       "events": [
-        "Monastir",
         "Hazebrouck"
       ]
     },
@@ -11398,9 +11401,7 @@
       "name": "Marc Polmans",
       "nation": "AUS",
       "rank": 700,
-      "events": [
-        "Qual. Australian Open"
-      ]
+      "events": []
     },
     {
       "name": "Matyas Fuele",
@@ -12750,7 +12751,7 @@
       ]
     },
     {
-      "name": "Aditya Vishal Balsekar",
+      "name": "Aditya Balsekar",
       "nation": "IND",
       "rank": 902,
       "events": [
@@ -12772,7 +12773,7 @@
       ]
     },
     {
-      "name": "Agustin Eduardo Cuellar Lorberg",
+      "name": "Agustín Cuéllar",
       "nation": "BOL",
       "rank": 905,
       "events": []
@@ -12812,7 +12813,7 @@
       ]
     },
     {
-      "name": "Lars Goran Verwerft",
+      "name": "Lars Verwerft",
       "nation": "BEL",
       "rank": 911,
       "events": [
@@ -13302,7 +13303,7 @@
       "nation": "USA",
       "rank": 986,
       "events": [
-        "Qual. San Diego"
+        "San Diego"
       ]
     },
     {
