@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-30T02:42:03.183561Z",
+  "retrieved_at": "2026-12-30T17:40:49.659278Z",
   "ranking_source": "https://live-tennis.eu/en/atp-live-ranking",
   "schedule_source": "https://live-tennis.eu/en/atp-schedule",
   "rankings": [
@@ -6009,7 +6009,10 @@
       "name": "Alexander Zverev",
       "nation": "GER",
       "rank": 1,
-      "events": []
+      "events": [
+        "Brisbane",
+        "Australian Open"
+      ]
     },
     {
       "name": "Jannik Sinner",
@@ -6021,62 +6024,84 @@
       "name": "Carlos Alcaraz",
       "nation": "ESP",
       "rank": 3,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Ben Shelton",
       "nation": "USA",
       "rank": 4,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Daniil Medvedev",
       "nation": "RUS",
       "rank": 5,
-      "events": []
+      "events": [
+        "Brisbane",
+        "Australian Open"
+      ]
     },
     {
       "name": "Arthur Fils",
       "nation": "FRA",
       "rank": 6,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Flavio Cobolli",
       "nation": "ITA",
       "rank": 7,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Frances Tiafoe",
       "nation": "USA",
       "rank": 8,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Taylor Fritz",
       "nation": "USA",
       "rank": 9,
-      "events": []
+      "events": [
+        "Brisbane",
+        "Australian Open"
+      ]
     },
     {
       "name": "Rafael Jódar",
       "nation": "ESP",
       "rank": 10,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Alex de Minaur",
       "nation": "AUS",
       "rank": 11,
-      "events": []
+      "events": [
+        "Brisbane",
+        "Australian Open"
+      ]
     },
     {
       "name": "Novak Djoković",
       "nation": "SRB",
       "rank": 12,
       "events": [
-        "Adelaide"
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6084,21 +6109,25 @@
       "nation": "USA",
       "rank": 13,
       "events": [
-        "Auckland"
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
       "name": "Jiří Lehečka",
       "nation": "CZE",
       "rank": 14,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Jakub Menšík",
       "nation": "CZE",
       "rank": 15,
       "events": [
-        "Auckland"
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6106,27 +6135,35 @@
       "nation": "ESP",
       "rank": 16,
       "events": [
-        "Adelaide"
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
       "name": "Félix Auger-Aliassime",
       "nation": "CAN",
       "rank": 17,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Casper Ruud",
       "nation": "NOR",
       "rank": 18,
-      "events": []
+      "events": [
+        "Hong Kong",
+        "Australian Open"
+      ]
     },
     {
       "name": "Brandon Nakashima",
       "nation": "USA",
       "rank": 19,
       "events": [
-        "Auckland"
+        "Brisbane",
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6151,13 +6188,19 @@
       "name": "Learner Tien",
       "nation": "USA",
       "rank": 22,
-      "events": []
+      "events": [
+        "Brisbane",
+        "Australian Open"
+      ]
     },
     {
       "name": "Andrey Rublev",
       "nation": "RUS",
       "rank": 23,
-      "events": []
+      "events": [
+        "Hong Kong",
+        "Australian Open"
+      ]
     },
     {
       "name": "Karen Khachanov",
@@ -6165,7 +6208,8 @@
       "rank": 24,
       "events": [
         "Hong Kong",
-        "Adelaide"
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6182,41 +6226,52 @@
       "nation": "MON",
       "rank": 26,
       "events": [
-        "Adelaide"
+        "Hong Kong",
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
       "name": "Lorenzo Musetti",
       "nation": "ITA",
       "rank": 27,
-      "events": []
+      "events": [
+        "Hong Kong",
+        "Australian Open"
+      ]
     },
     {
       "name": "Alexander Blockx",
       "nation": "BEL",
       "rank": 28,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Tomás Martín Etcheverry",
       "nation": "ARG",
       "rank": 29,
       "events": [
-        "Adelaide"
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
       "name": "Hubert Hurkacz",
       "nation": "POL",
       "rank": 30,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Alejandro Tabilo",
       "nation": "CHI",
       "rank": 31,
       "events": [
-        "Auckland"
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6224,6 +6279,7 @@
       "nation": "PER",
       "rank": 32,
       "events": [
+        "Brisbane",
         "Australian Open"
       ]
     },
@@ -6232,7 +6288,9 @@
       "nation": "FRA",
       "rank": 33,
       "events": [
-        "Adelaide"
+        "Hong Kong",
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6240,7 +6298,8 @@
       "nation": "GBR",
       "rank": 34,
       "events": [
-        "Adelaide"
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6248,14 +6307,18 @@
       "nation": "USA",
       "rank": 35,
       "events": [
-        "Adelaide"
+        "Hong Kong",
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
       "name": "Stefanos Tsitsipas",
       "nation": "GRE",
       "rank": 36,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Matteo Arnaldi",
@@ -6263,7 +6326,8 @@
       "rank": 37,
       "events": [
         "Brisbane",
-        "Adelaide"
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6271,21 +6335,27 @@
       "nation": "FRA",
       "rank": 38,
       "events": [
-        "Adelaide"
+        "Brisbane",
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
       "name": "Jan Lennard Struff",
       "nation": "GER",
       "rank": 39,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Botic van de Zandschulp",
       "nation": "NED",
       "rank": 40,
       "events": [
-        "Adelaide"
+        "Hong Kong",
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6309,7 +6379,8 @@
       "nation": "ESP",
       "rank": 43,
       "events": [
-        "Adelaide"
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6317,6 +6388,7 @@
       "nation": "BEL",
       "rank": 44,
       "events": [
+        "Hong Kong",
         "Adelaide",
         "Australian Open"
       ]
@@ -6335,14 +6407,18 @@
       "name": "João Fonseca",
       "nation": "BRA",
       "rank": 46,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Thiago Agustín Tirante",
       "nation": "ARG",
       "rank": 47,
       "events": [
-        "Auckland"
+        "Brisbane",
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6350,7 +6426,8 @@
       "nation": "FRA",
       "rank": 48,
       "events": [
-        "Hong Kong"
+        "Hong Kong",
+        "Australian Open"
       ]
     },
     {
@@ -6358,7 +6435,8 @@
       "nation": "ARG",
       "rank": 49,
       "events": [
-        "Auckland"
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6376,7 +6454,9 @@
       "nation": "CAN",
       "rank": 51,
       "events": [
-        "Adelaide"
+        "Brisbane",
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6384,7 +6464,9 @@
       "nation": "GBR",
       "rank": 52,
       "events": [
-        "Auckland"
+        "Brisbane",
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6402,7 +6484,8 @@
       "nation": "ARG",
       "rank": 54,
       "events": [
-        "Auckland"
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6411,7 +6494,8 @@
       "rank": 55,
       "events": [
         "Brisbane",
-        "Qual. Adelaide"
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6419,6 +6503,7 @@
       "nation": "POR",
       "rank": 56,
       "events": [
+        "Brisbane",
         "Qual. Adelaide",
         "Australian Open"
       ]
@@ -6428,7 +6513,9 @@
       "nation": "FRA",
       "rank": 57,
       "events": [
-        "Qual. Adelaide"
+        "Brisbane",
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6446,7 +6533,9 @@
       "nation": "FRA",
       "rank": 59,
       "events": [
-        "Auckland"
+        "Brisbane",
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6455,7 +6544,8 @@
       "rank": 60,
       "events": [
         "Brisbane",
-        "Qual. Adelaide"
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6473,7 +6563,8 @@
       "nation": "HUN",
       "rank": 62,
       "events": [
-        "Auckland"
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6481,7 +6572,9 @@
       "nation": "SRB",
       "rank": 63,
       "events": [
-        "Auckland"
+        "Hong Kong",
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6516,8 +6609,9 @@
       "nation": "USA",
       "rank": 67,
       "events": [
-        "Brisbane",
-        "Qual. Adelaide"
+        "Qual. Brisbane",
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6535,28 +6629,36 @@
       "nation": "ARG",
       "rank": 69,
       "events": [
-        "Brisbane",
-        "Auckland"
+        "Qual. Brisbane",
+        "Auckland",
+        "Australian Open"
       ]
     },
     {
       "name": "Jaume Munar",
       "nation": "ESP",
       "rank": 70,
-      "events": []
+      "events": [
+        "Hong Kong",
+        "Australian Open"
+      ]
     },
     {
       "name": "Martin Landaluce",
       "nation": "ESP",
       "rank": 71,
-      "events": []
+      "events": [
+        "Hong Kong",
+        "Australian Open"
+      ]
     },
     {
       "name": "Daniel Altmaier",
       "nation": "GER",
       "rank": 72,
       "events": [
-        "Qual. Auckland"
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6564,7 +6666,9 @@
       "nation": "SVK",
       "rank": 73,
       "events": [
-        "Qual. Adelaide"
+        "Hong Kong",
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6572,7 +6676,9 @@
       "nation": "RUS",
       "rank": 74,
       "events": [
-        "Qual. Adelaide"
+        "Hong Kong",
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6580,7 +6686,9 @@
       "nation": "FRA",
       "rank": 75,
       "events": [
-        "Qual. Auckland"
+        "Qual. Hong Kong",
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6588,7 +6696,8 @@
       "nation": "ESP",
       "rank": 76,
       "events": [
-        "Qual. Adelaide"
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6596,7 +6705,9 @@
       "nation": "USA",
       "rank": 77,
       "events": [
-        "Qual. Auckland"
+        "Qual. Brisbane",
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6604,7 +6715,8 @@
       "nation": "SRB",
       "rank": 78,
       "events": [
-        "Qual. Auckland"
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6612,7 +6724,9 @@
       "nation": "ARG",
       "rank": 79,
       "events": [
-        "Qual. Auckland"
+        "Qual. Hong Kong",
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6620,7 +6734,9 @@
       "nation": "FRA",
       "rank": 80,
       "events": [
-        "Qual. Adelaide"
+        "Qual. Brisbane",
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6633,7 +6749,9 @@
       "name": "Nikoloz Basilashvili",
       "nation": "GEO",
       "rank": 82,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "James Duckworth",
@@ -6650,7 +6768,9 @@
       "nation": "USA",
       "rank": 84,
       "events": [
-        "Qual. Adelaide"
+        "Qual. Hong Kong",
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -6658,7 +6778,8 @@
       "nation": "HKG",
       "rank": 85,
       "events": [
-        "Qual. Auckland"
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6666,7 +6787,8 @@
       "nation": "FRA",
       "rank": 86,
       "events": [
-        "Hong Kong"
+        "Qual. Hong Kong",
+        "Australian Open"
       ]
     },
     {
@@ -6674,46 +6796,60 @@
       "nation": "BRA",
       "rank": 87,
       "events": [
-        "Qual. Auckland"
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
       "name": "Dino Prižmić",
       "nation": "CRO",
       "rank": 88,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Toby Samuel",
       "nation": "GBR",
       "rank": 89,
       "events": [
-        "Qual. Adelaide"
+        "Qual. Brisbane",
+        "Qual. Adelaide",
+        "Australian Open"
       ]
     },
     {
       "name": "Jacob Fearnley",
       "nation": "GBR",
       "rank": 90,
-      "events": []
+      "events": [
+        "Qual. Brisbane",
+        "Australian Open"
+      ]
     },
     {
       "name": "Damir Džumhur",
       "nation": "BIH",
       "rank": 91,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Marco Trungelliti",
       "nation": "ARG",
       "rank": 92,
-      "events": []
+      "events": [
+        "Qual. Brisbane",
+        "Australian Open"
+      ]
     },
     {
       "name": "Benjamin Bonzi",
       "nation": "FRA",
       "rank": 93,
       "events": [
+        "Qual. Brisbane",
         "Australian Open"
       ]
     },
@@ -6722,7 +6858,9 @@
       "nation": "CHN",
       "rank": 94,
       "events": [
-        "Qual. Auckland"
+        "Qual. Brisbane",
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6730,7 +6868,9 @@
       "nation": "USA",
       "rank": 95,
       "events": [
-        "Qual. Auckland"
+        "Qual. Hong Kong",
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6738,7 +6878,9 @@
       "nation": "USA",
       "rank": 96,
       "events": [
-        "Qual. Auckland"
+        "Qual. Hong Kong",
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6746,7 +6888,9 @@
       "nation": "FIN",
       "rank": 97,
       "events": [
-        "Qual. Auckland"
+        "Qual. Brisbane",
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6754,7 +6898,8 @@
       "nation": "HUN",
       "rank": 98,
       "events": [
-        "Qual. Auckland"
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6762,7 +6907,8 @@
       "nation": "AUS",
       "rank": 99,
       "events": [
-        "Brisbane"
+        "Brisbane",
+        "Australian Open"
       ]
     },
     {
@@ -6770,7 +6916,9 @@
       "nation": "USA",
       "rank": 100,
       "events": [
-        "Qual. Auckland"
+        "Qual. Hong Kong",
+        "Qual. Auckland",
+        "Australian Open"
       ]
     },
     {
@@ -6778,7 +6926,8 @@
       "nation": "CRO",
       "rank": 101,
       "events": [
-        "Canberra"
+        "Canberra",
+        "Australian Open"
       ]
     },
     {
@@ -6786,14 +6935,17 @@
       "nation": "KAZ",
       "rank": 102,
       "events": [
-        "Qual. Australian Open"
+        "Australian Open"
       ]
     },
     {
       "name": "Sebastian Korda",
       "nation": "USA",
       "rank": 103,
-      "events": []
+      "events": [
+        "Hong Kong",
+        "Australian Open"
+      ]
     },
     {
       "name": "Martin Damm",
@@ -6809,6 +6961,7 @@
       "nation": "RSA",
       "rank": 105,
       "events": [
+        "Qual. Brisbane",
         "Qual. Australian Open"
       ]
     },
@@ -6832,7 +6985,8 @@
       "nation": "BOL",
       "rank": 108,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -6840,6 +6994,7 @@
       "nation": "USA",
       "rank": 109,
       "events": [
+        "Qual. Brisbane",
         "Qual. Auckland",
         "Australian Open"
       ]
@@ -6858,6 +7013,7 @@
       "nation": "ITA",
       "rank": 111,
       "events": [
+        "Qual. Hong Kong",
         "Qual. Australian Open"
       ]
     },
@@ -6875,7 +7031,8 @@
       "nation": "CZE",
       "rank": 113,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -6883,7 +7040,9 @@
       "nation": "FRA",
       "rank": 114,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Hong Kong",
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -6899,6 +7058,7 @@
       "nation": "POR",
       "rank": 116,
       "events": [
+        "Qual. Brisbane",
         "Qual. Australian Open"
       ]
     },
@@ -6907,6 +7067,7 @@
       "nation": "AUS",
       "rank": 117,
       "events": [
+        "Qual. Brisbane",
         "Australian Open"
       ]
     },
@@ -6915,6 +7076,7 @@
       "nation": "AUS",
       "rank": 118,
       "events": [
+        "Qual. Hong Kong",
         "Qual. Australian Open"
       ]
     },
@@ -6933,7 +7095,8 @@
       "rank": 120,
       "events": [
         "Bengaluru",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -6942,7 +7105,8 @@
       "rank": 121,
       "events": [
         "Bengaluru",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -6951,7 +7115,8 @@
       "rank": 122,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -6959,7 +7124,8 @@
       "nation": "USA",
       "rank": 123,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -6967,6 +7133,7 @@
       "nation": "CRO",
       "rank": 124,
       "events": [
+        "Qual. Brisbane",
         "Qual. Australian Open"
       ]
     },
@@ -6975,7 +7142,9 @@
       "nation": "ITA",
       "rank": 125,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Hong Kong",
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -6983,6 +7152,7 @@
       "nation": "JPN",
       "rank": 126,
       "events": [
+        "Qual. Brisbane",
         "Australian Open"
       ]
     },
@@ -7010,7 +7180,8 @@
       "rank": 129,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7018,7 +7189,8 @@
       "nation": "AUS",
       "rank": 130,
       "events": [
-        "Canberra"
+        "Canberra",
+        "Australian Open"
       ]
     },
     {
@@ -7027,7 +7199,8 @@
       "rank": 131,
       "events": [
         "Bengaluru",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7035,7 +7208,8 @@
       "nation": "ESP",
       "rank": 132,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7051,6 +7225,7 @@
       "nation": "GRE",
       "rank": 134,
       "events": [
+        "Qual. Hong Kong",
         "Qual. Australian Open"
       ]
     },
@@ -7060,7 +7235,8 @@
       "rank": 135,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7076,6 +7252,7 @@
       "nation": "BUL",
       "rank": 137,
       "events": [
+        "Qual. Brisbane",
         "Qual. Australian Open"
       ]
     },
@@ -7093,7 +7270,9 @@
       "nation": "JPN",
       "rank": 139,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Hong Kong",
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7101,6 +7280,7 @@
       "nation": "KOR",
       "rank": 140,
       "events": [
+        "Qual. Brisbane",
         "Qual. Australian Open"
       ]
     },
@@ -7186,7 +7366,9 @@
       "nation": "USA",
       "rank": 151,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Hong Kong",
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7195,7 +7377,8 @@
       "rank": 152,
       "events": [
         "Bengaluru",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7212,7 +7395,8 @@
       "rank": 154,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7230,7 +7414,8 @@
       "rank": 156,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7239,7 +7424,8 @@
       "rank": 157,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7247,6 +7433,7 @@
       "nation": "FRA",
       "rank": 158,
       "events": [
+        "Qual. Brisbane",
         "Qual. Australian Open"
       ]
     },
@@ -7254,13 +7441,17 @@
       "name": "Jack Draper",
       "nation": "GBR",
       "rank": 159,
-      "events": []
+      "events": [
+        "Lyon"
+      ]
     },
     {
       "name": "Zhizhen Zhang",
       "nation": "CHN",
       "rank": 160,
-      "events": []
+      "events": [
+        "Lyon"
+      ]
     },
     {
       "name": "Dušan Lajović",
@@ -7300,7 +7491,9 @@
       "name": "Gabriel Diallo",
       "nation": "CAN",
       "rank": 165,
-      "events": []
+      "events": [
+        "San Diego 1"
+      ]
     },
     {
       "name": "Pavel Kotov",
@@ -7308,7 +7501,8 @@
       "rank": 166,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7326,7 +7520,8 @@
       "rank": 168,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7334,7 +7529,8 @@
       "nation": "AUT",
       "rank": 169,
       "events": [
-        "Glasgow"
+        "Glasgow",
+        "Koblenz"
       ]
     },
     {
@@ -7342,7 +7538,8 @@
       "nation": "BEL",
       "rank": 170,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7351,7 +7548,8 @@
       "rank": 171,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7385,7 +7583,8 @@
       "rank": 175,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7402,7 +7601,9 @@
       "nation": "ITA",
       "rank": 177,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Brisbane",
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7410,7 +7611,8 @@
       "nation": "LUX",
       "rank": 178,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7435,7 +7637,8 @@
       "nation": "DEN",
       "rank": 181,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7452,7 +7655,8 @@
       "nation": "PER",
       "rank": 183,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7460,7 +7664,9 @@
       "nation": "GER",
       "rank": 184,
       "events": [
-        "Qual. Australian Open"
+        "Brisbane",
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7468,7 +7674,8 @@
       "nation": "BRA",
       "rank": 185,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7477,7 +7684,8 @@
       "rank": 186,
       "events": [
         "Bengaluru",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7486,7 +7694,8 @@
       "rank": 187,
       "events": [
         "Qual. Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7495,7 +7704,8 @@
       "rank": 188,
       "events": [
         "Qual. Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7504,7 +7714,8 @@
       "rank": 189,
       "events": [
         "Qual. Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7521,7 +7732,8 @@
       "nation": "CAN",
       "rank": 191,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7529,7 +7741,8 @@
       "nation": "USA",
       "rank": 192,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7545,7 +7758,8 @@
       "nation": "ESP",
       "rank": 194,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7572,14 +7786,17 @@
       "rank": 197,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
       "name": "Valerio Aboian",
       "nation": "ARG",
       "rank": 198,
-      "events": []
+      "events": [
+        "Itajai"
+      ]
     },
     {
       "name": "August Holmgren",
@@ -7587,7 +7804,8 @@
       "rank": 199,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7595,7 +7813,8 @@
       "nation": "LTU",
       "rank": 200,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7621,7 +7840,8 @@
       "rank": 203,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7629,7 +7849,8 @@
       "nation": "URU",
       "rank": 204,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7638,7 +7859,8 @@
       "rank": 205,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7646,7 +7868,8 @@
       "nation": "CHI",
       "rank": 206,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7655,7 +7878,8 @@
       "rank": 207,
       "events": [
         "Qual. Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7671,7 +7895,7 @@
       "nation": "ESP",
       "rank": 209,
       "events": [
-        "Maringa"
+        "Itajai"
       ]
     },
     {
@@ -7688,7 +7912,8 @@
       "nation": "BOL",
       "rank": 211,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7696,7 +7921,8 @@
       "nation": "ARG",
       "rank": 212,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7713,7 +7939,8 @@
       "nation": "GBR",
       "rank": 214,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7728,20 +7955,25 @@
       "rank": 216,
       "events": [
         "Bengaluru",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
       "name": "Felipe Meligeni Alves",
       "nation": "BRA",
       "rank": 217,
-      "events": []
+      "events": [
+        "Itajai"
+      ]
     },
     {
       "name": "Daniel Rincon",
       "nation": "ESP",
       "rank": 218,
-      "events": []
+      "events": [
+        "Lyon"
+      ]
     },
     {
       "name": "Andy Andrade",
@@ -7749,7 +7981,8 @@
       "rank": 219,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7758,7 +7991,8 @@
       "rank": 220,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7767,7 +8001,8 @@
       "rank": 221,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "San Diego 1"
       ]
     },
     {
@@ -7775,7 +8010,8 @@
       "nation": "ITA",
       "rank": 222,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7783,7 +8019,8 @@
       "nation": "GBR",
       "rank": 223,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Lyon"
       ]
     },
     {
@@ -7816,7 +8053,8 @@
       "nation": "BRA",
       "rank": 227,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7824,7 +8062,8 @@
       "nation": "ARG",
       "rank": 228,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7837,7 +8076,9 @@
       "name": "Genaro Olivieri",
       "nation": "ARG",
       "rank": 230,
-      "events": []
+      "events": [
+        "Itajai"
+      ]
     },
     {
       "name": "Maxim Mrva",
@@ -7845,7 +8086,8 @@
       "rank": 231,
       "events": [
         "Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7869,7 +8111,9 @@
       "nation": "ITA",
       "rank": 234,
       "events": [
-        "Bengaluru"
+        "Bengaluru",
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7877,7 +8121,8 @@
       "nation": "JPN",
       "rank": 235,
       "events": [
-        "Noumea"
+        "Noumea",
+        "San Diego 1"
       ]
     },
     {
@@ -7900,7 +8145,8 @@
       "nation": "CHN",
       "rank": 238,
       "events": [
-        "Hong Kong"
+        "Hong Kong",
+        "Lyon"
       ]
     },
     {
@@ -7909,7 +8155,8 @@
       "rank": 239,
       "events": [
         "Qual. Canberra",
-        "Glasgow"
+        "Glasgow",
+        "Lyon"
       ]
     },
     {
@@ -7917,7 +8164,8 @@
       "nation": "GER",
       "rank": 240,
       "events": [
-        "Glasgow"
+        "Glasgow",
+        "Koblenz"
       ]
     },
     {
@@ -7925,7 +8173,8 @@
       "nation": "ESP",
       "rank": 241,
       "events": [
-        "Bengaluru"
+        "Bengaluru",
+        "Lyon"
       ]
     },
     {
@@ -7934,7 +8183,8 @@
       "rank": 242,
       "events": [
         "Noumea",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Koblenz"
       ]
     },
     {
@@ -7943,7 +8193,8 @@
       "rank": 243,
       "events": [
         "Qual. Canberra",
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -7972,28 +8223,34 @@
       "name": "Michele Ribecai",
       "nation": "ITA",
       "rank": 247,
-      "events": []
+      "events": [
+        "Koblenz"
+      ]
     },
     {
       "name": "Philip Henning",
       "nation": "RSA",
       "rank": 248,
       "events": [
-        "Qual. Canberra"
+        "Qual. Canberra",
+        "Lyon"
       ]
     },
     {
       "name": "Maks Kaśnikowski",
       "nation": "POL",
       "rank": 249,
-      "events": []
+      "events": [
+        "Lyon"
+      ]
     },
     {
       "name": "Juan Pablo Varillas",
       "nation": "PER",
       "rank": 250,
       "events": [
-        "Qual. Australian Open"
+        "Qual. Australian Open",
+        "Itajai"
       ]
     },
     {
@@ -8027,7 +8284,8 @@
       "nation": "CRO",
       "rank": 254,
       "events": [
-        "Tigre"
+        "Tigre",
+        "Itajai"
       ]
     },
     {
@@ -8045,7 +8303,8 @@
       "rank": 256,
       "events": [
         "Nottingham 1",
-        "Glasgow"
+        "Glasgow",
+        "Koblenz"
       ]
     },
     {
@@ -8060,7 +8319,9 @@
       "name": "Leandro Riedi",
       "nation": "SUI",
       "rank": 258,
-      "events": []
+      "events": [
+        "Koblenz"
+      ]
     },
     {
       "name": "Lui Maxted",
@@ -8074,7 +8335,9 @@
       "name": "Filippo Romano",
       "nation": "ITA",
       "rank": 260,
-      "events": []
+      "events": [
+        "Lyon"
+      ]
     },
     {
       "name": "Vitaliy Sachko",
@@ -8082,7 +8345,8 @@
       "rank": 261,
       "events": [
         "Nottingham 1",
-        "Glasgow"
+        "Glasgow",
+        "Koblenz"
       ]
     },
     {
@@ -8090,7 +8354,8 @@
       "nation": "IND",
       "rank": 262,
       "events": [
-        "Bengaluru"
+        "Bengaluru",
+        "Koblenz"
       ]
     },
     {
@@ -8117,7 +8382,8 @@
       "rank": 266,
       "events": [
         "Nottingham 1",
-        "Glasgow"
+        "Glasgow",
+        "Koblenz"
       ]
     },
     {
@@ -8126,7 +8392,8 @@
       "rank": 267,
       "events": [
         "Nottingham 1",
-        "Glasgow"
+        "Glasgow",
+        "San Diego 1"
       ]
     },
     {
@@ -8135,7 +8402,8 @@
       "rank": 268,
       "events": [
         "Nottingham 1",
-        "Glasgow"
+        "Glasgow",
+        "Lyon"
       ]
     },
     {
@@ -8287,7 +8555,8 @@
       "rank": 288,
       "events": [
         "Qual. Los Angeles",
-        "Tigre"
+        "Tigre",
+        "Itajai"
       ]
     },
     {
@@ -8302,7 +8571,9 @@
       "name": "Igor Marcondes",
       "nation": "BRA",
       "rank": 290,
-      "events": []
+      "events": [
+        "Itajai"
+      ]
     },
     {
       "name": "Jonáš Forejtek",
@@ -8437,7 +8708,8 @@
       "rank": 308,
       "events": [
         "Los Angeles",
-        "Tigre"
+        "Tigre",
+        "Itajai"
       ]
     },
     {
@@ -8534,7 +8806,9 @@
       "name": "Holger Rune",
       "nation": "DEN",
       "rank": 321,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Giles Hussey",
@@ -8695,8 +8969,7 @@
       "nation": "RUS",
       "rank": 343,
       "events": [
-        "Agadir",
-        "Antalya 2"
+        "Agadir"
       ]
     },
     {
@@ -8844,7 +9117,8 @@
       "nation": "ITA",
       "rank": 363,
       "events": [
-        "Tigre"
+        "Tigre",
+        "Itajai"
       ]
     },
     {
@@ -9063,9 +9337,7 @@
       "name": "Blaise Bicknell",
       "nation": "JAM",
       "rank": 394,
-      "events": [
-        "San Diego 2"
-      ]
+      "events": []
     },
     {
       "name": "Sergi Perez Contri",
@@ -9121,7 +9393,8 @@
       "rank": 402,
       "events": [
         "Manacor",
-        "Manacor 2"
+        "Manacor 2",
+        "Lyon"
       ]
     },
     {
@@ -9261,7 +9534,8 @@
       "nation": "AUS",
       "rank": 420,
       "events": [
-        "Adelaide"
+        "Adelaide",
+        "Australian Open"
       ]
     },
     {
@@ -9284,7 +9558,7 @@
       "rank": 423,
       "events": [
         "Qual. Bengaluru",
-        "Antalya 2"
+        "Chennai"
       ]
     },
     {
@@ -9544,9 +9818,7 @@
       "name": "Oleg Prihodko",
       "nation": "MKD",
       "rank": 458,
-      "events": [
-        "Cadolzburg"
-      ]
+      "events": []
     },
     {
       "name": "Lorenzo Carboni",
@@ -9596,7 +9868,9 @@
       "name": "Arthur Cazaux",
       "nation": "FRA",
       "rank": 465,
-      "events": []
+      "events": [
+        "Australian Open"
+      ]
     },
     {
       "name": "Alexander Weis",
@@ -9898,7 +10172,6 @@
       "nation": "IRI",
       "rank": 506,
       "events": [
-        "Monastir 2",
         "Monastir 3"
       ]
     },
@@ -9916,8 +10189,7 @@
       "nation": "JPN",
       "rank": 508,
       "events": [
-        "Qual. Bengaluru",
-        "Chennai"
+        "Qual. Bengaluru"
       ]
     },
     {
@@ -10109,7 +10381,7 @@
       "rank": 535,
       "events": [
         "Antalya",
-        "Qual. Antalya 2"
+        "Antalya 2"
       ]
     },
     {
@@ -10250,7 +10522,6 @@
       "nation": "SWE",
       "rank": 555,
       "events": [
-        "Hazebrouck",
         "Monastir 3"
       ]
     },
@@ -10599,9 +10870,7 @@
       "name": "Marcel Zieliński",
       "nation": "POL",
       "rank": 605,
-      "events": [
-        "Maringa"
-      ]
+      "events": []
     },
     {
       "name": "Nino Ehrenschneider",
@@ -10705,7 +10974,7 @@
       "rank": 620,
       "events": [
         "Qual. Noumea",
-        "Bressuire"
+        "Monastir 3"
       ]
     },
     {
@@ -10732,7 +11001,7 @@
       "rank": 624,
       "events": [
         "Qual. Bengaluru",
-        "Qual. Chennai"
+        "Chennai"
       ]
     },
     {
@@ -10783,9 +11052,7 @@
       "name": "Léo Raquillet",
       "nation": "FRA",
       "rank": 632,
-      "events": [
-        "Monastir 3"
-      ]
+      "events": []
     },
     {
       "name": "Rafael Tosetto",
@@ -10846,8 +11113,7 @@
       "nation": "AUS",
       "rank": 641,
       "events": [
-        "Qual. Noumea",
-        "San Diego 2"
+        "Qual. Noumea"
       ]
     },
     {
@@ -10870,7 +11136,7 @@
       "rank": 644,
       "events": [
         "Hazebrouck",
-        "Qual. Cadolzburg"
+        "Cadolzburg"
       ]
     },
     {
@@ -10885,7 +11151,7 @@
       "rank": 646,
       "events": [
         "Qual. Bengaluru",
-        "Qual. Chennai"
+        "Chennai"
       ]
     },
     {
@@ -10908,7 +11174,7 @@
       "nation": "GBR",
       "rank": 649,
       "events": [
-        "Qual. Chennai"
+        "Bressuire"
       ]
     },
     {
@@ -10917,7 +11183,7 @@
       "rank": 650,
       "events": [
         "Qual. Bengaluru",
-        "Qual. Chennai"
+        "Chennai"
       ]
     },
     {
@@ -10930,9 +11196,7 @@
       "name": "Tomasz Berkieta",
       "nation": "POL",
       "rank": 652,
-      "events": [
-        "Monastir 3"
-      ]
+      "events": []
     },
     {
       "name": "Ryuki Matsuda",
@@ -10949,7 +11213,7 @@
       "rank": 654,
       "events": [
         "Manacor",
-        "Qual. Manacor 2"
+        "Manacor 2"
       ]
     },
     {
@@ -11030,7 +11294,7 @@
       "rank": 666,
       "events": [
         "Qual. Bengaluru",
-        "Qual. Chennai"
+        "Chennai"
       ]
     },
     {
@@ -11151,7 +11415,7 @@
       "rank": 683,
       "events": [
         "Monastir 2",
-        "Qual. Chennai"
+        "Monastir 3"
       ]
     },
     {
@@ -11202,7 +11466,7 @@
       "rank": 690,
       "events": [
         "Antalya",
-        "Qual. Antalya 2"
+        "Antalya 2"
       ]
     },
     {
@@ -11228,8 +11492,7 @@
       "nation": "ESP",
       "rank": 694,
       "events": [
-        "Manacor",
-        "Qual. Manacor 2"
+        "Manacor"
       ]
     },
     {
@@ -11237,8 +11500,7 @@
       "nation": "FRA",
       "rank": 695,
       "events": [
-        "Hazebrouck",
-        "Monastir 3"
+        "Hazebrouck"
       ]
     },
     {
@@ -11246,24 +11508,20 @@
       "nation": "UKR",
       "rank": 696,
       "events": [
-        "Qual. Antalya 2"
+        "Antalya 2"
       ]
     },
     {
       "name": "Kalin Ivanovski",
       "nation": "MKD",
       "rank": 697,
-      "events": [
-        "Qual. Monastir 3"
-      ]
+      "events": []
     },
     {
       "name": "Marc Polmans",
       "nation": "AUS",
       "rank": 698,
-      "events": [
-        "Australian Open"
-      ]
+      "events": []
     },
     {
       "name": "Matyas Fuele",
@@ -11276,7 +11534,7 @@
       "nation": "ROU",
       "rank": 700,
       "events": [
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -11319,8 +11577,7 @@
       "nation": "USA",
       "rank": 706,
       "events": [
-        "Ithaca",
-        "Qual. Santiago"
+        "Ithaca"
       ]
     },
     {
@@ -11373,7 +11630,7 @@
       "rank": 714,
       "events": [
         "Antalya",
-        "Qual. Antalya 2"
+        "Antalya 2"
       ]
     },
     {
@@ -11393,7 +11650,7 @@
       "nation": "AUT",
       "rank": 717,
       "events": [
-        "Qual. Manacor 2"
+        "Cadolzburg"
       ]
     },
     {
@@ -11408,7 +11665,7 @@
       "rank": 719,
       "events": [
         "Monastir 2",
-        "Qual. Monastir 3"
+        "Monastir 3"
       ]
     },
     {
@@ -11439,7 +11696,7 @@
       "rank": 723,
       "events": [
         "Monastir 2",
-        "Qual. Monastir 3"
+        "Monastir 3"
       ]
     },
     {
@@ -11460,7 +11717,7 @@
       "rank": 726,
       "events": [
         "Los Angeles",
-        "Qual. Santiago"
+        "Santiago"
       ]
     },
     {
@@ -11552,8 +11809,7 @@
       "nation": "DEN",
       "rank": 740,
       "events": [
-        "Hazebrouck",
-        "Qual. Cadolzburg"
+        "Cadolzburg"
       ]
     },
     {
@@ -11561,16 +11817,14 @@
       "nation": "UZB",
       "rank": 741,
       "events": [
-        "Qual. Antalya 2"
+        "Monastir 3"
       ]
     },
     {
       "name": "Yusuke Takahashi",
       "nation": "JPN",
       "rank": 742,
-      "events": [
-        "Qual. Chennai"
-      ]
+      "events": []
     },
     {
       "name": "Tomás Martínez",
@@ -11585,8 +11839,7 @@
       "nation": "RUS",
       "rank": 744,
       "events": [
-        "Agadir",
-        "Qual. Antalya 2"
+        "Agadir"
       ]
     },
     {
@@ -11619,7 +11872,7 @@
       "rank": 749,
       "events": [
         "Qual. Hazebrouck",
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -11634,7 +11887,7 @@
       "rank": 751,
       "events": [
         "Qual. Noumea",
-        "Qual. Antalya 2"
+        "Antalya 2"
       ]
     },
     {
@@ -11693,7 +11946,7 @@
       "rank": 759,
       "events": [
         "Manacor",
-        "Qual. Manacor 2"
+        "Manacor 2"
       ]
     },
     {
@@ -11715,7 +11968,7 @@
       "nation": "FRA",
       "rank": 762,
       "events": [
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -11729,7 +11982,6 @@
       "nation": "USA",
       "rank": 764,
       "events": [
-        "San Diego",
         "San Diego 2"
       ]
     },
@@ -11745,7 +11997,7 @@
       "rank": 766,
       "events": [
         "Manacor",
-        "Qual. Manacor 2"
+        "Manacor 2"
       ]
     },
     {
@@ -11847,7 +12099,7 @@
       "nation": "SVK",
       "rank": 781,
       "events": [
-        "Qual. Manacor 2"
+        "Manacor 2"
       ]
     },
     {
@@ -11862,7 +12114,7 @@
       "rank": 783,
       "events": [
         "Hazebrouck",
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -11870,8 +12122,7 @@
       "nation": "JPN",
       "rank": 784,
       "events": [
-        "Qual. Noumea",
-        "Qual. Chennai"
+        "Qual. Noumea"
       ]
     },
     {
@@ -11886,7 +12137,7 @@
       "rank": 786,
       "events": [
         "Qual. Los Angeles",
-        "Qual. Santiago"
+        "Santiago"
       ]
     },
     {
@@ -11899,17 +12150,15 @@
       "name": "Calvin Müller",
       "nation": "GER",
       "rank": 788,
-      "events": [
-        "Qual. Cadolzburg"
-      ]
+      "events": []
     },
     {
       "name": "Adrien Gobat",
       "nation": "FRA",
       "rank": 789,
       "events": [
-        "Qual. Hazebrouck",
-        "Qual. Bressuire"
+        "Hazebrouck",
+        "Bressuire"
       ]
     },
     {
@@ -11917,7 +12166,7 @@
       "nation": "CZE",
       "rank": 790,
       "events": [
-        "Qual. Bressuire"
+        "Cadolzburg"
       ]
     },
     {
@@ -11965,7 +12214,7 @@
       "nation": "RUS",
       "rank": 797,
       "events": [
-        "Qual. Monastir 3"
+        "Monastir 3"
       ]
     },
     {
@@ -11973,8 +12222,8 @@
       "nation": "SWE",
       "rank": 798,
       "events": [
-        "Qual. Hazebrouck",
-        "Qual. Cadolzburg"
+        "Hazebrouck",
+        "Cadolzburg"
       ]
     },
     {
@@ -12120,7 +12369,7 @@
       "nation": "FRA",
       "rank": 820,
       "events": [
-        "Qual. Manacor 2"
+        "Manacor 2"
       ]
     },
     {
@@ -12129,7 +12378,7 @@
       "rank": 821,
       "events": [
         "Qual. Hazebrouck",
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -12161,7 +12410,7 @@
       "rank": 825,
       "events": [
         "Manacor",
-        "Qual. Manacor 2"
+        "Manacor 2"
       ]
     },
     {
@@ -12212,7 +12461,7 @@
       "rank": 833,
       "events": [
         "Monastir 2",
-        "Qual. Monastir 3"
+        "Monastir 3"
       ]
     },
     {
@@ -12232,7 +12481,7 @@
       "nation": "GER",
       "rank": 836,
       "events": [
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -12241,7 +12490,7 @@
       "rank": 837,
       "events": [
         "Manacor",
-        "Qual. Cadolzburg"
+        "Cadolzburg"
       ]
     },
     {
@@ -12250,7 +12499,7 @@
       "rank": 838,
       "events": [
         "Qual. Los Angeles",
-        "Qual. Santiago"
+        "Santiago"
       ]
     },
     {
@@ -12278,7 +12527,7 @@
       "nation": "GRE",
       "rank": 842,
       "events": [
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -12308,16 +12557,14 @@
       "nation": "NED",
       "rank": 846,
       "events": [
-        "Qual. Santiago"
+        "Santiago"
       ]
     },
     {
       "name": "Kerem Yilmaz",
       "nation": "TUR",
       "rank": 847,
-      "events": [
-        "Qual. Antalya 2"
-      ]
+      "events": []
     },
     {
       "name": "Lukáš Klein",
@@ -12331,7 +12578,7 @@
       "rank": 849,
       "events": [
         "Qual. Hazebrouck",
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -12375,7 +12622,7 @@
       "nation": "ITA",
       "rank": 856,
       "events": [
-        "Qual. Cadolzburg"
+        "Cadolzburg"
       ]
     },
     {
@@ -12441,7 +12688,7 @@
       "rank": 865,
       "events": [
         "Monastir 2",
-        "Qual. Monastir 3"
+        "Monastir 3"
       ]
     },
     {
@@ -12457,7 +12704,7 @@
       "nation": "FRA",
       "rank": 867,
       "events": [
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -12522,7 +12769,7 @@
       "rank": 876,
       "events": [
         "Qual. Nottingham 1",
-        "Qual. Cadolzburg"
+        "Cadolzburg"
       ]
     },
     {
@@ -12678,8 +12925,7 @@
       "nation": "IND",
       "rank": 899,
       "events": [
-        "Qual. Noumea",
-        "Qual. Chennai"
+        "Qual. Noumea"
       ]
     },
     {
@@ -12701,7 +12947,7 @@
       "nation": "BOL",
       "rank": 902,
       "events": [
-        "Qual. Santiago"
+        "Santiago"
       ]
     },
     {
@@ -12716,7 +12962,7 @@
       "rank": 904,
       "events": [
         "San Diego",
-        "Qual. San Diego 2"
+        "San Diego 2"
       ]
     },
     {
@@ -12739,7 +12985,7 @@
       "rank": 907,
       "events": [
         "San Diego",
-        "Qual. San Diego 2"
+        "San Diego 2"
       ]
     },
     {
@@ -12784,7 +13030,7 @@
       "rank": 913,
       "events": [
         "Agadir",
-        "Qual. Monastir 3"
+        "Qual. Manacor 2"
       ]
     },
     {
@@ -12793,7 +13039,7 @@
       "rank": 914,
       "events": [
         "Qual. Los Angeles",
-        "Qual. Santiago"
+        "Santiago"
       ]
     },
     {
@@ -12816,7 +13062,7 @@
       "nation": "BEL",
       "rank": 917,
       "events": [
-        "Qual. Bressuire"
+        "Bressuire"
       ]
     },
     {
@@ -12824,7 +13070,7 @@
       "nation": "CZE",
       "rank": 918,
       "events": [
-        "Qual. Cadolzburg"
+        "Cadolzburg"
       ]
     },
     {
@@ -12935,9 +13181,7 @@
       "name": "Ronald Hohmann",
       "nation": "USA",
       "rank": 935,
-      "events": [
-        "San Diego"
-      ]
+      "events": []
     },
     {
       "name": "Jordan Hasson",
@@ -13022,7 +13266,7 @@
       "nation": "GRE",
       "rank": 948,
       "events": [
-        "Maringa"
+        "Qual. Bressuire"
       ]
     },
     {
@@ -13047,9 +13291,7 @@
       "name": "Hugo Hashimoto",
       "nation": "JPN",
       "rank": 952,
-      "events": [
-        "Qual. San Diego 2"
-      ]
+      "events": []
     },
     {
       "name": "Vlad Cristian Breazu",
@@ -13091,9 +13333,7 @@
       "name": "Antoni Fabre",
       "nation": "FRA",
       "rank": 959,
-      "events": [
-        "Qual. Antalya 2"
-      ]
+      "events": []
     },
     {
       "name": "Benjamin O'Connell",
@@ -13101,7 +13341,7 @@
       "rank": 960,
       "events": [
         "San Diego",
-        "Qual. San Diego 2"
+        "San Diego 2"
       ]
     },
     {
@@ -13165,7 +13405,6 @@
       "nation": "USA",
       "rank": 969,
       "events": [
-        "San Diego",
         "Qual. San Diego 2"
       ]
     },
@@ -13255,9 +13494,7 @@
       "name": "Jonas Gundacker",
       "nation": "AUT",
       "rank": 983,
-      "events": [
-        "Qual. Antalya 2"
-      ]
+      "events": []
     },
     {
       "name": "Lucca Liu",
@@ -13304,7 +13541,7 @@
       "rank": 989,
       "events": [
         "Ithaca",
-        "Qual. San Diego 2"
+        "San Diego 2"
       ]
     },
     {
@@ -13358,7 +13595,7 @@
       "rank": 997,
       "events": [
         "Monastir 2",
-        "Qual. Bressuire"
+        "Qual. Monastir 3"
       ]
     },
     {
